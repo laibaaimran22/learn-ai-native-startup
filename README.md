@@ -94,6 +94,14 @@ At Demo Day (step 51) you answer all three questions for your own company, with 
 
 > 🏫 **Taking this academy in a class?** The [Student Guide](docs/student-guide.md) turns the 55 steps into 31 classes (or 17 on the fast track): what you will be able to do in each, what you build, what happens in class and at home, and what to read before the next class.
 
+## The big idea: outcome as a service
+
+Customers don't want to be in the software business. They want the work done. In a [short keynote](https://www.facebook.com/share/v/1FLUJtzSXp/) in December 2026, the innovation strategist Shawn Kanungo put it this way: "SaaS is dead." Customers want to pay for "outcomes," and "you can charge way more for outcomes than software." Software, he argued, will go headless, used by AI agents in the background; agents will become ambient, "always on in the background"; and people with "deep vertical context" about what their clients do will be worth more. That is one speaker's view, not proof, but *The AI Agent Factory* makes [outcome as a service](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#outcome-as-a-service-the-theme-of-this-book) its main theme, and this academy is built to turn it into a company.
+
+Each idea has its steps. You choose one vertical, one body of work, and decide whether to sell finished work or software (step 7). You price the result before you build (step 13) and charge per accepted result (step 37). Your Universal AI Application is headless by design: one core you own, used through Claude, ChatGPT and other AI apps, with screens only where a person needs them. Its workers run on events and schedules, and by step 46 the company runs on them. What the academy won't tell you is that programming is over. Claude or Codex writes most of the code, but you specify it, own its architecture and verify it, and a person still answers for every outcome you sell.
+
+> **AI Workers are the means. Trusted outcomes are the value. Human accountability is the foundation.**
+
 ## Why a venture-building academy
 
 Building is no longer the hard part. With Claude Code or Codex as co-founder, developer and domain expert, one founder can often ship in weeks what used to take a team months, though production engineering, regulation and professional judgment still set real limits. So the founders who win are the ones who choose well what to build, prove it with real people before they build it, keep every worker earning more than it costs, and build a company that keeps running when they step out of the loop.
@@ -116,6 +124,10 @@ The book and all four Panaversity programs share four [desired outcomes](docs/de
 The first desired outcome is the one the others rest on: becoming a **self-directed learner**, someone who takes responsibility for their own learning, and who is curious, reflective and persevering in the lifelong pursuit of learning, driven by passion and purpose. AI tools change every few months, so the skill that lasts is teaching yourself the next one.
 
 In every step you set your own goal, make the AI explain its work instead of just doing it, find answers yourself when you are stuck, and end with three reflection lines in `NOTES.md`: what you learned, what was hard and how you got past it, and what you will learn next on your own. **[Take charge of your own learning](docs/take-charge-of-your-own-learning.md)** shows how, with a prompt for each. Hold yourself to one rule: if you can't explain what you submit, you haven't learned it yet.
+
+## How you learn: Read, Build, Defend
+
+This academy is taught with the **[Panaversity AI Learning Framework (PALF): Read, Build, Defend](docs/ai-learning-framework.md)**, the way the book and every Panaversity program work together. **Read** the book at home, for understanding. **Build** each step in your own fork, in a class or on your own, for skill. **Defend** your work, through stage gates passed on evidence, project defences, AI-free challenges and grading against a public rubric, for proof that someone else can check. Classes follow the steps, not the book's chapters: you read before class, and class time goes to building, with the instructor beside you. Competence first; the certificate follows.
 
 ## Who it is for
 
