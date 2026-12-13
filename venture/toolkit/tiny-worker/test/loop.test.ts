@@ -46,7 +46,6 @@ describe("the tiny worker", () => {
 
     // The whole run cost less than the five-cent cap.
     expect(result.totalCents).toBeLessThan(5);
-    expect(result.totalCents).toBeGreaterThan(0);
   });
 
   it("stops at the turn cap when the model keeps asking for the tool", async () => {

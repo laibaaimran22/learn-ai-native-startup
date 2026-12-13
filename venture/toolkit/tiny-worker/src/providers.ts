@@ -4,7 +4,7 @@
 import type { ChatMessage, ContentBlock, ModelCall, ModelResponse, Tool, ToolResultBlock, ToolUseBlock } from "./types.ts";
 
 // Anthropic's API already uses our shapes, so this is a small wrapper.
-export function anthropicModel(key: string, model: string, system: string, maxTokens = 1024): ModelCall {
+export function anthropicModel(key: string, model: string, system: string): ModelCall {
   return async (messages, tools) => {
     const response = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
@@ -15,7 +15,7 @@ export function anthropicModel(key: string, model: string, system: string, maxTo
       },
       body: JSON.stringify({
         model,
-        max_tokens: maxTokens,
+        max_tokens: 1024,
         system,
         messages,
         tools: tools.map(toAnthropicTool),

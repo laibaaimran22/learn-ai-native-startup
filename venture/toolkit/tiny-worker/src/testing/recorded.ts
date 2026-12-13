@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";
-import type { ChatMessage, ContentBlock, ModelCall, ModelResponse } from "../types.ts";
+import type { ContentBlock, ModelCall, ModelResponse } from "../types.ts";
 
 // What one saved answer looks like in the file: the raw Messages API shape.
 type RawResponse = {
@@ -8,7 +8,7 @@ type RawResponse = {
   usage: { input_tokens: number; output_tokens: number };
 };
 
-type RawFixture = { note: string; task: string; model: string; responses: RawResponse[] };
+type RawFixture = { responses: RawResponse[] };
 
 // Read a fixture from the fixtures folder.
 export async function readFixture(name: string): Promise<ModelResponse[]> {
@@ -26,13 +26,10 @@ export async function readFixture(name: string): Promise<ModelResponse[]> {
 }
 
 // A model that replays saved answers in order. No key, no network, no cost.
-// It also keeps every conversation it was sent, so a test can look at them.
 export function makeRecorder(responses: ModelResponse[]) {
-  const sent: ChatMessage[][] = [];
   let index = 0;
 
-  const callModel: ModelCall = async (messages) => {
-    sent.push(structuredClone(messages));
+  const callModel: ModelCall = async () => {
     const response = responses[index];
     if (!response) {
       throw new Error(`The fixture ran out of answers after ${index}.`);
@@ -41,5 +38,5 @@ export function makeRecorder(responses: ModelResponse[]) {
     return response;
   };
 
-  return { callModel, sent };
+  return { callModel };
 }

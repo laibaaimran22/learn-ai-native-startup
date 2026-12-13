@@ -26,38 +26,6 @@ function pickProvider(): Provider | null {
     };
   }
 
-  const groq = process.env.GROQ_API_KEY;
-  if (groq) {
-    const model = process.env.MODEL ?? "llama-3.3-70b-versatile";
-    return {
-      name: "groq",
-      model,
-      price: FREE_TIER_PRICE,
-      callModel: openAiCompatibleModel({
-        baseUrl: "https://api.groq.com/openai/v1/chat/completions",
-        key: groq,
-        model,
-        system: SYSTEM,
-      }),
-    };
-  }
-
-  const openRouter = process.env.OPENROUTER_API_KEY;
-  if (openRouter) {
-    const model = process.env.MODEL ?? "meta-llama/llama-3.3-70b-instruct:free";
-    return {
-      name: "openrouter (free model)",
-      model,
-      price: FREE_TIER_PRICE,
-      callModel: openAiCompatibleModel({
-        baseUrl: "https://openrouter.ai/api/v1/chat/completions",
-        key: openRouter,
-        model,
-        system: SYSTEM,
-      }),
-    };
-  }
-
   const gemini = process.env.GEMINI_API_KEY;
   if (gemini) {
     const model = process.env.MODEL ?? "gemini-3.5-flash-lite";
@@ -80,7 +48,7 @@ function pickProvider(): Provider | null {
 const provider = pickProvider();
 if (!provider) {
   console.error(
-    "No key found. Put a free key in .env: GEMINI_API_KEY, GROQ_API_KEY or OPENROUTER_API_KEY. Use ANTHROPIC_API_KEY only if you have one.",
+    "No key found. Put a free key in .env: GEMINI_API_KEY. Use ANTHROPIC_API_KEY only if you have one.",
   );
   process.exit(1);
 }

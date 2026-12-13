@@ -13,13 +13,11 @@ Done when: `venture/toolkit/tiny-worker/` runs one tool in a loop with a five-tu
 
 ## Free route (no paid key)
 
-Groq signup gave an error, so Google AI Studio is the first choice. GitHub Models is not an option: GitHub retired it on 30 July 2026.
+Groq signup gave an error, so Google AI Studio is the only free route left in the code. GitHub Models is not an option: GitHub retired it on 30 July 2026.
 
 I do not use paid services. The worker can reach a free model instead of Claude:
 
 - `GEMINI_API_KEY` (aistudio.google.com, free, no card)
-- `GROQ_API_KEY` (console.groq.com, free, no card, about 1,000 requests a day)
-- `OPENROUTER_API_KEY` (openrouter.ai, free models, about 50 requests a day)
 - `ANTHROPIC_API_KEY` (paid, only if I ever have it)
 
 `src/run.ts` uses the first key it finds in `.env`. `src/providers.ts` holds the two routes: Anthropic's API, and any free API with the OpenAI shape. The loop, the caps and the trace are the same for both.

@@ -12,12 +12,12 @@ All data is made up. No key is needed for the tests.
 - `src/pricing.ts` — the per-million token prices and the cost of one call, in cents.
 - `src/tools.ts` — `lookupCategories`, the one Ledger Desk tool, with a typed input schema.
 - `src/loop.ts` — the agent loop: the model call, the tool run, the two caps and the trace.
-- `src/providers.ts` — the two model routes: Anthropic's API, and a free OpenAI-shaped API (Groq, Google AI Studio).
+- `src/providers.ts` — the two model routes: Anthropic's API, and the free Gemini API.
 - `src/run.ts` — the real run: uses the first key it finds, then writes `trace.json`.
-- `src/demo.ts` — a dry run: replays the recorded answer and prints the trace. No key, no cost.
+
 - `src/testing/recorded.ts` — reads a fixture and replays it as the model. No key, no network.
 - `fixtures/live-run.json` — the answers from one real Gemini run; the first test replays them.
-- `fixtures/answer-then-stop.json` — a hand-written run in the same shape, used by the demo and the dollar-cap test.
+- `fixtures/answer-then-stop.json` — a hand-written run in the same shape, used by the dollar-cap test.
 - `fixtures/keeps-asking.json` — a made-up model that never answers, for the turn-cap test.
 - `test/loop.test.ts` — three tests: tool called once, turn cap, dollar cap.
 - `trace.json` — the trace of one real run. It appears after `npm run run`.
@@ -28,7 +28,6 @@ All data is made up. No key is needed for the tests.
 npm install     # or: bun install
 npm test        # the three tests, with no key and no network
 npm run typecheck
-npm run demo    # a dry run from the recorded answer; writes trace.fixture.json
 npm run run     # one real run; needs a key in .env
 ```
 
