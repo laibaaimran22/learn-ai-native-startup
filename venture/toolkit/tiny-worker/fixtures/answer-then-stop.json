@@ -1,0 +1,29 @@
+{
+  "note": "Recorded model answers, in the shape the Messages API returns. The loop and its tests read this file. Replace it with fixtures/live-run.json from a real run when you have a key.",
+  "task": "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why",
+  "model": "claude-sonnet-4-5",
+  "responses": [
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01_recorded_1",
+          "name": "lookupCategories",
+          "input": { "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR" }
+        }
+      ],
+      "usage": { "input_tokens": 1180, "output_tokens": 64 }
+    },
+    {
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "type": "text",
+          "text": "Use category 5000, Cost of goods sold - ingredients.\n\nWhy: the line pays METRO FLOUR SUPPLY, a flour supplier, and METRO is one of the words listed for category 5000. Flour is an ingredient the bakery buys to make what it sells, so it is a cost of goods sold, not rent (6100), utilities (6200) or bank fees (6300).\n\nThis is a draft for a qualified accountant to check."
+        }
+      ],
+      "usage": { "input_tokens": 1860, "output_tokens": 142 }
+    }
+  ]
+}

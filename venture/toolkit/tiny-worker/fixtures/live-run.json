@@ -1,0 +1,50 @@
+{
+  "note": "Recorded from one real run. The tests can replay it with no key.",
+  "task": "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why",
+  "model": "gemini-3.5-flash-lite",
+  "responses": [
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "call_5513627062892485864",
+          "name": "lookupCategories",
+          "input": {
+            "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR"
+          },
+          "raw": {
+            "extra_content": {
+              "google": {
+                "thought_signature": "EqMBCqABAVjVB3vgxgdWm5ILc/siad2Nb4e7HOUJ6+VXk03yuK9sj4PZcn6P/ZOAuQUjBp0BTfolTMotktECisajoUN5vpR9fl7HhestEzOUNGulAez1XVb9/r1L1V62Dsg5Pqgv9l9iULtcBDvLMxnX3EFkNpdTPOqUzJrK60zhYOBvz4h3iumr3Hc1r3oGvecJO82WibkY4tDByvkW+CIwDN/bgQ=="
+              }
+            },
+            "function": {
+              "arguments": "{\"bankLine\":\"METRO FLOUR SUPPLY 4,250.00 DR\"}",
+              "name": "lookupCategories"
+            },
+            "id": "call_5513627062892485864",
+            "type": "function"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 176,
+        "output_tokens": 30
+      }
+    },
+    {
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "type": "text",
+          "text": "Category **5000 (Cost of goods sold - ingredients)**. \n\n**Reason:** Metro Flour Supply is a supplier of flour and baking inputs for the bakery, so this purchase of raw ingredients should be recorded under ingredients and supplies."
+        }
+      ],
+      "usage": {
+        "input_tokens": 385,
+        "output_tokens": 49
+      }
+    }
+  ]
+}

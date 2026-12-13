@@ -1,0 +1,79 @@
+{
+  "note": "A made-up model that never answers and only asks for the same tool. The turn-cap test uses it to prove the loop stops itself.",
+  "task": "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why",
+  "model": "claude-sonnet-4-5",
+  "responses": [
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_02_recorded_1",
+          "name": "lookupCategories",
+          "input": { "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR" }
+        }
+      ],
+      "usage": { "input_tokens": 1180, "output_tokens": 64 }
+    },
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_02_recorded_2",
+          "name": "lookupCategories",
+          "input": { "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR" }
+        }
+      ],
+      "usage": { "input_tokens": 1700, "output_tokens": 66 }
+    },
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_02_recorded_3",
+          "name": "lookupCategories",
+          "input": { "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR" }
+        }
+      ],
+      "usage": { "input_tokens": 2220, "output_tokens": 66 }
+    },
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_02_recorded_4",
+          "name": "lookupCategories",
+          "input": { "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR" }
+        }
+      ],
+      "usage": { "input_tokens": 2740, "output_tokens": 66 }
+    },
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_02_recorded_5",
+          "name": "lookupCategories",
+          "input": { "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR" }
+        }
+      ],
+      "usage": { "input_tokens": 3260, "output_tokens": 66 }
+    },
+    {
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_02_recorded_6",
+          "name": "lookupCategories",
+          "input": { "bankLine": "METRO FLOUR SUPPLY 4,250.00 DR" }
+        }
+      ],
+      "usage": { "input_tokens": 3780, "output_tokens": 66 }
+    }
+  ]
+}

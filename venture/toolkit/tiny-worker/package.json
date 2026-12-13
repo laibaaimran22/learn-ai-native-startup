@@ -1,0 +1,21 @@
+{
+  "name": "tiny-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One agent loop for Ledger Desk: one tool, a turn cap, a dollar cap and a trace.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "run": "node --env-file-if-exists=.env src/run.ts",
+    "demo": "node src/demo.ts"
+  },
+  "dependencies": {
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
