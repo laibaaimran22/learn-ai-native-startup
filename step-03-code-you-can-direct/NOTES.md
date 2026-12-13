@@ -1,0 +1,33 @@
+# Step 03: Code You Can Direct — NOTES
+
+Done when: `venture/toolkit/match-bank-line/` has a SPEC.md with at least six cases, a `match.test.ts` with one test per case written before the code, a `match.ts` that makes all tests pass, and a REVIEW.md that names a mistake I caught.
+
+## What I did
+
+- Wrote SPEC.md by hand: 11 cases, including two possible matches, a split payment, a refund, a foreign currency, reuse, and empty inputs.
+- Wrote 12 tests by hand in match.test.ts, one per case.
+- Let the code be written to the spec and tests. All 12 pass.
+- Reviewed match.ts with the checklist and wrote REVIEW.md. Three mistakes I caught are listed there.
+
+## Dr. Gilsdorf rounds (on SPEC.md)
+
+- Round 1 grade: 7/10 (clear: 7, specific: 6, honest: 8). Evidence: cases listed, but the split-payment rule was vague.
+- Round 2 grade: 8.5/10 (clear: 9, specific: 8, honest: 8.5). Evidence: split payment stated as "no match"; reference rule clarified.
+- Round 3 grade: 9/10 (clear: 9, specific: 9, honest: 9). Evidence: every case has a test; the review names real mistakes.
+
+Stopped at 9/10.
+
+## What I would do differently
+
+- Write the spec in the bookkeeper's words first, then turn it into rules. I started with rules.
+- Ask the domain expert (accountant) to check the split-payment case before coding.
+
+## Practice questions
+
+Not attempted yet. The ten questions are at the end of `step-03-code-you-can-direct/README.md`. Answer them alone, without AI, under two minutes each, then open the answers. Record the score out of ten and the domains of the misses here.
+
+## Reflection
+
+- What I learned: the spec and the tests are mine; the code is Claude's. Passing tests alone are not enough.
+- What was hard and how I got past it: writing the awkward cases first; I listed every edge case I could think of, then kept the ones a bookkeeper would meet.
+- What I will learn next on my own: how to read a failing test's output and say what went wrong.
