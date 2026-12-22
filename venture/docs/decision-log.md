@@ -1,5 +1,11 @@
 # Decision log
 
+## Step 9 decisions (2026-12-22)
+
+- Problem hypothesis. Options: keep it broad ("small businesses hate bookkeeping") vs narrow and testable (owners of 1-3 shops, 6-10 hours/month, spot cash shortfalls 3 weeks late, paid overdraft fee). Who decided: me, with the AI as co-founder. Why: a narrow, testable statement tells me whom to interview and what would make me stop. Evidence: `venture/docs/problem.md`. What would change it: interviews showing the problem is rare, mild or already solved.
+- Riskiest assumptions. Options: many assumptions vs three. Who decided: me. Why: three is enough to test in ten interviews; more would dilute focus. Evidence: `venture/docs/problem.md`. What would change it: an expert or customer pointing to a bigger risk.
+- Devil's advocate. Options: accept the argument and pivot vs record it and keep going. Who decided: me. Why: the argument raised real risks (trust in AI, narrow market) but the overdraft fee gives a concrete cost to test. Evidence: `venture/docs/problem.md`. What would change it: interviews showing owners do not feel the pain.
+
 | Date | Decision | Options considered | Who decided | Why | Evidence | What would change it |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-12 | Venture: Ledger Desk (working name) | Default venture vs own idea | me | Beginner; no tested idea yet; academy recommends Ledger Desk first | Step 00 checks A-D | A tested problem of my own after step 51 |
