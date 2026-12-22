@@ -1,5 +1,10 @@
 # Decision log
 
+## Step 13 decisions (2026-12-22)
+
+- First price. Options: $50 per month per shop vs $100 per month vs price after interviews. Who decided: me. Why: $50 is below what a bookkeeper charges and above the cost of one job, so there is a margin. Evidence: `venture/docs/first-price.md`. What would change it: interviews showing owners spend more or less than $50 on bookkeeping today.
+- Cost model inputs. Options: guess all inputs now vs wait for interviews. Who decided: me. Why: a guessed model with labels is better than no model; guesses will be replaced by measurements in steps 16 and 18. Evidence: `venture/toolkit/cost-model/model.ts`. What would change it: interview data or prototype measurements.
+
 ## Step 11 decisions (2026-12-22)
 
 - Target profile priority. Options: reach all shop owners at once vs start with trade group members. Who decided: me. Why: trade group members are easiest to reach, trust each other, and a referral from one opens the next. Evidence: `venture/docs/discovery/target-profile.md`. What would change it: finding a faster route to twenty owners outside the trade group.

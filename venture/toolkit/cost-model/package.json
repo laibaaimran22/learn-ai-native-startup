@@ -1,0 +1,16 @@
+{
+  "name": "cost-model",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cost model for one job of Ledger Desk: one month of books kept and closed for one small shop.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
