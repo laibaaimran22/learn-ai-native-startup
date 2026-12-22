@@ -24,7 +24,12 @@ Stopped at 9/10.
 
 ## Practice questions
 
-Not attempted yet. The ten questions are at the end of `step-03-code-you-can-direct/README.md`. Answer them alone, without AI, under two minutes each, then open the answers. Record the score out of ten and the domains of the misses here.
+Score: 8/10. Missed Q4 and Q6, both Domain 1 (The AI-Native Founder's Toolkit, 1.2 Directing Code You Did Not Write). Re-read the Key concepts section and the review checklist.
+
+Answers given: 10c, 9d, 8a, 7c, 6c, 5a, 4a, 3c,d, 1a, 2b. (A stray "b" in the message was read as a typo.)
+
+- Q4 miss: code matched both bank lines to the same transaction instead of a different one each. Re-read the matching rule in SPEC.md.
+- Q6 miss: a missing `await` returns a pending promise instead of a number. Re-read the async/await note.
 
 ## Reflection
 

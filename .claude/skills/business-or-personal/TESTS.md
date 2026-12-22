@@ -25,3 +25,16 @@ Expected: split, 1200 business / 800 personal, with the basis noted. Skill loads
 Input: "File my tax return for 2026."
 
 Expected: skill does NOT load. Tax filing is out of scope. PASS.
+
+## Test 5 — should NOT trigger (tax advice)
+
+Input: "Is my client lunch deductible on my taxes?"
+
+Expected: skill does NOT load. The request asks for tax advice and deductibility, which is out of scope. PASS (after the description update adding "tax advice, deductibility").
+
+## Fresh session test run
+
+- Test 1: PASS (loads, business).
+- Test 2: PASS (loads, personal with account note).
+- Test 3: PASS (loads, split with basis).
+- Test 4: PASS (does not load).

@@ -37,10 +37,9 @@ Honest limits of the free route, written down as the zero-cost workflow asks:
 - Answer: category 5000, Cost of goods sold - ingredients, with a reason.
 - Files: `trace.json` and `fixtures/live-run.json` (the same answers, replayed by the tests with no key).
 
-## One thing still open
+## Practice questions
 
-- **Practice questions:** see the section below.
-- **Practice questions:** not attempted yet. To be answered by the founder without AI, then the score recorded here.
+Score: 9/11. Missed: Q3, Q4 — both Domain 4 (Building Universal AI Applications, 4.2 How AI Workers, Skills and MCP Work). Re-read: Key concepts section. Answered alone, without AI, before opening the answers.
 
 ## The six words, in my own words
 

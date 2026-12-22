@@ -1,6 +1,6 @@
 ---
 name: interview-debrief
-description: Turn anonymized interview notes into three lists (confirmed, challenged, surprised), each with a short quote and the question that drew it out, plus one line on what to ask next time. Use when the user pastes notes from a customer or expert interview and asks for a debrief. Do not use for meeting minutes, sales calls, or notes that contain names, company names or contact details.
+description: Turn anonymized interview notes into three lists (confirmed, challenged, surprised), each with a short quote and the question that drew it out, plus one line on what to ask next time. Use when the user pastes notes from a customer or expert interview and asks for a debrief, a summary of what was confirmed, challenged or surprising, or what to ask next time. Do not use for meeting minutes, sales calls, or notes that contain names, company names or contact details.
 ---
 
 # Interview debrief

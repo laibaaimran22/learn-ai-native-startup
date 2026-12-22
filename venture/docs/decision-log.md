@@ -3,7 +3,28 @@
 | Date | Decision | Options considered | Who decided | Why | Evidence | What would change it |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-12 | Venture: Ledger Desk (working name) | Default venture vs own idea | me | Beginner; no tested idea yet; academy recommends Ledger Desk first | Step 00 checks A-D | A tested problem of my own after step 51 |
-| 2026-12-13 | Expert method captured as a skill: rules with examples and a source for each, with unclear cases marked "needs review" | Skill with rules vs a lookup list of past verdicts vs general accounting principles | me, with the AI interviewed as the expert and verified against IRS § 162, Pub 334, Pub 583 and the IRS FAQ | A lookup list breaks on the first new case; general principles are not this method; rules with sources are checkable and versionable | venture/skills/business-or-personal/SKILL.md; sources listed in the skill | A real accountant reviews and signs the rules before any customer relies on them |
+| 2026-12-13 | Expert method captured as a skill: rules with examples and a source for each, with unclear cases marked "needs review" | Skill with rules vs a lookup list of past verdicts vs general accounting principles | me, with the AI interviewed as the expert; rules 1–4 and the records note verified against IRS FAQ, 26 U.S.C. § 162, IRS Pub 334 and IRS Pub 583 (checked by me on 16 Dec 2026); rule 5 is AI judgment | A lookup list breaks on the first new case; general principles are not this method; rules with sources are checkable and versionable | venture/skills/business-or-personal/SKILL.md; sources listed in the skill | A real accountant reviews and signs the rules before any customer relies on them |
 | 2026-12-13 | Match rule: a line matches one transaction by exact amount, date within 3 days, and matching references when both sides have one; more than one candidate is ambiguous and matches nothing | Exact match only vs fuzzy amount vs partial/split matching | me | A wrong match posts the wrong payment to a bank line; exact amounts and a 3-day window are what a bookkeeper checks first; guessing on ties is unsafe | SPEC.md; 12 tests pass | A real customer's pilot showing that partial payments are common, which would need a new spec and new tests |
 | 2026-12-13 | Model route for the worker: a free OpenAI-shaped API (Google AI Studio, Gemini), through one small provider file | Paid Anthropic key vs free Groq/Gemini key vs recorded answers only | me | No paid services; the loop, caps and trace stay the same, and the trace records which model ran | Step 2 README; docs/quratulain-zero-cost-ai-workflow.md; 4 tests pass including the provider test | A real customer's data, which needs a paid key with a spending limit and a provider that does not train on it |
 | 2026-12-13 | First tiny worker: task "suggest a category for a bank line", one tool `lookupCategories` returning a made-up chart of accounts | One broad worker (whole monthly close) vs one small task vs a chat helper with no tool | me | A small task with one fact the model must look up shows the loop, the caps and the trace in one readable run | Step 2 README; made-up bakery data | A real customer's bank line in a pilot, which changes the tool's categories and its approval step |
+| 2026-12-22 | Step 1 co-founder interview done: first customer type is a clothing shop; five-line summary and three biggest unknowns recorded below | Answer ten co-founder questions vs leave the interview open | me | The venture's answers must be mine, not the AI's, and they must stay marked as estimates until real customers are asked | My interview answers in the Step 1 session, confirmed by me on 2026-12-22 | Real customer conversations in steps 11 and 12, which turn estimates into evidence |
+
+## Co-founder interview (Step 1, 2026-12-22)
+
+Confirmed by me on 2026-12-22.
+
+Summary (five lines):
+1. The venture stays Ledger Desk (working name). The first customer will be a clothing shop. I dropped the school idea.
+2. I have seen my family's clothing business accounts work, but I have not done the work myself. So my problem list is an estimate, not evidence.
+3. Three problems I estimate: daily sales are not recorded clearly, credit (udhaar) accounts go wrong, and the month-end close takes too much time. This is still only an estimate.
+4. What I bring: family experience and a habit of learning. If a shop-owner says "we do it ourselves", I will say: mistakes can happen, so it is better to verify.
+5. Price is not fixed yet. I want to charge according to the work needed.
+
+Three biggest unknowns:
+1. Will my family's business or any clothing shop really become the first customer? (My answer: I do not know yet.)
+2. I do not know the full bookkeeping work yet.
+3. I do not know yet what a customer will pay. "As much as the work requires" is not a price yet.
+
+My three biggest fears: finding a customer is hard, a mistake in the accounts, and technical things feeling hard.
+
+All of these are estimates from my own experience. No customer has been asked yet.
