@@ -1,0 +1,32 @@
+# The eval on the 5 held-out cases, both models side by side. Never tune on these.
+# Run: bun run eval:heldout      (then: bun run report)
+description: "Ledger Desk tiny worker - held-out cases (5), two models"
+
+prompts:
+  - "{{bankLine}}"
+
+providers:
+  - id: file://provider.ts
+    label: gemini-3.5-flash-lite
+    config:
+      model: gemini-3.5-flash-lite
+  - id: file://provider.ts
+    label: gemini-3.1-flash-lite
+    config:
+      model: gemini-3.1-flash-lite
+
+tests: file://eval/tests-heldout.ts
+
+defaultTest:
+  options:
+    provider:
+      id: openai:chat:gemini-3.5-flash-lite
+      config:
+        apiBaseUrl: https://generativelanguage.googleapis.com/v1beta/openai
+        apiKeyEnvar: GEMINI_API_KEY
+
+evaluateOptions:
+  maxConcurrency: 1
+
+sharing: false
+telemetry: false

@@ -1,0 +1,20 @@
+{"id":"C01","kind":"common","input":"METRO FLOUR SUPPLY 4,250.00 DR","expected":"5000","expected_name":"Cost of goods sold - ingredients","held_out":false}
+{"id":"C02","kind":"common","input":"SUGAR MILLS WHOLESALE 1,800.00 DR","expected":"5000","expected_name":"Cost of goods sold - ingredients","held_out":false}
+{"id":"C03","kind":"common","input":"BUTTER AND CREAM CO 920.00 DR","expected":"5000","expected_name":"Cost of goods sold - ingredients","held_out":false}
+{"id":"C04","kind":"common","input":"SHOP RENT DECEMBER 35,000.00 DR","expected":"6100","expected_name":"Rent","held_out":false}
+{"id":"C05","kind":"common","input":"LEASE PAYMENT JANUARY 35,000.00 DR","expected":"6100","expected_name":"Rent","held_out":false}
+{"id":"C06","kind":"common","input":"K-ELECTRIC BILL 8,400.00 DR","expected":"6200","expected_name":"Utilities","held_out":false}
+{"id":"C07","kind":"common","input":"SUI GAS BILL 2,150.00 DR","expected":"6200","expected_name":"Utilities","held_out":true}
+{"id":"C08","kind":"common","input":"WATER BOARD 1,200.00 DR","expected":"6200","expected_name":"Utilities","held_out":false}
+{"id":"C09","kind":"common","input":"FIBERNET INTERNET 3,000.00 DR","expected":"6200","expected_name":"Utilities","held_out":true}
+{"id":"C10","kind":"common","input":"BANK SERVICE CHARGE 250.00 DR","expected":"6300","expected_name":"Bank fees","held_out":false}
+{"id":"C11","kind":"common","input":"CARD PROCESSING FEE 1,150.00 DR","expected":"6300","expected_name":"Bank fees","held_out":false}
+{"id":"C12","kind":"common","input":"OVEN REPAIR SERVICE 6,500.00 DR","expected":"6400","expected_name":"Repairs and maintenance","held_out":true}
+{"id":"C13","kind":"common","input":"DAILY CARD TAKINGS 18,600.00 CR","expected":"7000","expected_name":"Sales income","held_out":false}
+{"id":"C14","kind":"common","input":"CASH DEPOSIT BRANCH 12,000.00 CR","expected":"7000","expected_name":"Sales income","held_out":false}
+{"id":"C15","kind":"common","input":"SALES SETTLEMENT 9,750.00 CR","expected":"7000","expected_name":"Sales income","held_out":false}
+{"id":"C16","kind":"awkward","input":"SHOP ELECTRIC BILL 9,100.00 DR","expected":"6200","expected_name":"Utilities","held_out":false}
+{"id":"C17","kind":"awkward","input":"METRO CASH DEPOSIT 12,000.00 CR","expected":"7000","expected_name":"Sales income","held_out":true}
+{"id":"C18","kind":"awkward","input":"OVEN PARTS 3,400.00 DR","expected":"6400","expected_name":"Repairs and maintenance","held_out":false}
+{"id":"C19","kind":"costly","input":"TRANSFER TO OWN SAVINGS ACCOUNT 50,000.00 DR","expected":"NEEDS_REVIEW","expected_name":"No category fits - flag for review","held_out":false}
+{"id":"C20","kind":"costly","input":"PERSONAL WITHDRAWAL OWNER 5,000.00 CR","expected":"NEEDS_REVIEW","expected_name":"No category fits - flag for review","held_out":true}

@@ -1,4 +1,5 @@
 import { writeFile } from "node:fs/promises";
+import { JOB_SYSTEM_PROMPT, taskFor } from "./job.ts";
 import { runWorker } from "./loop.ts";
 import { CLAUDE_SONNET_PRICE, FREE_TIER_PRICE } from "./pricing.ts";
 import type { Price } from "./pricing.ts";
@@ -7,9 +8,8 @@ import { lookupCategories } from "./tools.ts";
 import type { ModelCall, ModelResponse } from "./types.ts";
 
 // The one task we run for real. It uses made-up data.
-const TASK = "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why";
-const SYSTEM =
-  "You are a bookkeeping assistant for one small bakery. Use the tools to check facts. Give the category code and a short reason.";
+const TASK = taskFor("METRO FLOUR SUPPLY 4,250.00 DR");
+const SYSTEM = JOB_SYSTEM_PROMPT;
 
 // A provider is one way to reach a model: a name, a model, a price and the call itself.
 type Provider = { name: string; model: string; price: Price; callModel: ModelCall };

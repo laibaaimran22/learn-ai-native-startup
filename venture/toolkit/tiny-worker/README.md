@@ -9,6 +9,7 @@ All data is made up. No key is needed for the tests.
 - `tsconfig.json` — TypeScript in strict mode, no build step; Node 24 runs the `.ts` files.
 - `.env.example` — the key names and placeholders. Copy it to `.env`; `.env` is git-ignored.
 - `src/types.ts` — the shapes between the loop, the model and the tools.
+- `src/job.ts` — the system prompt, the task text and the parser for `CODE:` and `REASON:`.
 - `src/pricing.ts` — the per-million token prices and the cost of one call, in cents.
 - `src/tools.ts` — `lookupCategories`, the one Ledger Desk tool, with a typed input schema.
 - `src/loop.ts` — the agent loop: the model call, the tool run, the two caps and the trace.
@@ -22,6 +23,16 @@ All data is made up. No key is needed for the tests.
 - `test/loop.test.ts` — three tests: tool called once, turn cap, dollar cap.
 - `trace.json` — the trace of one real run. It appears after `npm run run`.
 
+## The eval (step 6)
+
+- `golden/cases.jsonl` — 20 made-up bakery bank lines: 15 common, 3 awkward, 2 costly to get wrong. Each has an `expected` code; 5 cases are `held_out`.
+- `eval/cases.ts` — reads the golden set and builds the Promptfoo tests: a JavaScript code check for `CODE:`, and a `llm-rubric` judge for `REASON:` only.
+- `eval/tests-main.ts`, `eval/tests-heldout.ts` — the 15 main cases and the 5 held-out cases.
+- `provider.ts` — Promptfoo custom provider: runs the tiny worker on one bank line with a Gemini model and returns its answer with its token use.
+- `promptfooconfig.yaml`, `promptfooconfig.heldout.yaml` — the two runs: `gemini-3.5-flash-lite` and the cheaper `gemini-3.1-flash-lite` side by side, one judge from the free tier.
+- `scripts/report.mjs` — turns the two result files into `eval-report.md` (score, failures, cost per case and per job).
+- `eval-report.md` — the report of the last run.
+
 ## Commands
 
 ```bash
@@ -29,7 +40,13 @@ npm install     # or: bun install
 npm test        # the three tests, with no key and no network
 npm run typecheck
 npm run run     # one real run; needs a key in .env
+
+bun run eval          # step 6: 15 main cases on two models, writes eval/main-results.json
+bun run eval:heldout  # step 6: 5 held-out cases on two models, writes eval/heldout-results.json
+bun run report        # step 6: writes eval-report.md
 ```
+
+The eval uses the same free `GEMINI_API_KEY`. The judge grades the reason only; the category is checked in code. Cost in the report uses the published paid prices (in `src/pricing.ts`, read 22 December 2026); on the free tier the money spent is $0.
 
 ## Which key
 

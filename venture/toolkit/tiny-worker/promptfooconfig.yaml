@@ -1,0 +1,36 @@
+# The eval on the 15 cases the founder can look at, both models side by side.
+# Run: bun run eval      (then: bun run report)
+description: "Ledger Desk tiny worker - golden set, main cases (15), two models"
+
+prompts:
+  - "{{bankLine}}"
+
+providers:
+  - id: file://provider.ts
+    label: gemini-3.5-flash-lite
+    config:
+      model: gemini-3.5-flash-lite
+  - id: file://provider.ts
+    label: gemini-3.1-flash-lite
+    config:
+      model: gemini-3.1-flash-lite
+
+tests: file://eval/tests-main.ts
+
+defaultTest:
+  options:
+    # The judge grades the reason only; the category is checked in code.
+    # Free tier on 22 Dec 2026: the stronger models answered 503, so the judge is
+    # the newer lite model (same family as one worker). OpenAI-shaped endpoint because
+    # promptfoo's google provider stalled on repeated judge calls here.
+    provider:
+      id: openai:chat:gemini-3.5-flash-lite
+      config:
+        apiBaseUrl: https://generativelanguage.googleapis.com/v1beta/openai
+        apiKeyEnvar: GEMINI_API_KEY
+
+evaluateOptions:
+  maxConcurrency: 1
+
+sharing: false
+telemetry: false

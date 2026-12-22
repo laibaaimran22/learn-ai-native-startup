@@ -7,13 +7,17 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "run": "node --env-file-if-exists=.env src/run.ts"
+    "run": "node --env-file-if-exists=.env src/run.ts",
+    "eval": "promptfoo eval -c promptfooconfig.yaml --output eval/main-results.json --no-cache --no-share",
+    "eval:heldout": "promptfoo eval -c promptfooconfig.heldout.yaml --output eval/heldout-results.json --no-cache --no-share",
+    "report": "node scripts/report.mjs"
   },
   "dependencies": {
     "zod": "^4.1.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
+    "promptfoo": "^0.128.0",
     "typescript": "^5.9.0",
     "vitest": "^3.2.0"
   }
