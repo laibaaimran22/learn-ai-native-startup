@@ -29,6 +29,12 @@ My three biggest fears: finding a customer is hard, a mistake in the accounts, a
 
 All of these are estimates from my own experience. No customer has been asked yet.
 
+## Step 8 decisions (2026-12-22)
+
+- Founding pair. Options: find a partner now vs work solo with a committed expert. Who decided: me. Why: no partner or expert is available yet, so I work solo and use the AI-as-expert route, recording each rule as "AI expert, verified against [source]". Evidence: `venture/docs/founders.md`. What would change it: a committed expert joining and re-approving the twenty rules.
+- Approval authority for the knowledge record. Options: human:expert vs human:founder. Who decided: me. Why: no expert yet, so I am the approval authority for `knowledge/rules/` until one joins. Evidence: `venture/ksor/.ksor/governance.yaml`. What would change it: a qualified person joining and becoming the approval authority.
+- Review contract. Options: sign now as founder vs wait for an expert. Who decided: me. Why: I signed version 1 as founder, naming who must sign before a customer relies on the worker. Evidence: `venture/docs/review-contract.md`. What would change it: a committed expert signing version 2.
+
 ## Step 7 decisions (2026-12-22)
 
 - Body of work. Options: stay with Ledger Desk (bookkeeping for small retailers) vs choose my own vertical. Who decided: me. Why: I know the retail shop context and can reach owners. Evidence: `venture/docs/vertical-decision.md` section 1. What would change it: an expert or customer pointing to a better vertical.

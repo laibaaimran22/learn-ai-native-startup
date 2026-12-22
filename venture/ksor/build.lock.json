@@ -1,0 +1,268 @@
+{
+  "format": 1,
+  "build_id": "sha256:ce8675795ef7a2f4e09053a912aaf20e11dd54b1c9c3ba30adc8f9ab6f8194a0",
+  "ksor_version": "0.0.67",
+  "okf": {
+    "version": "0.2",
+    "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
+    "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
+  },
+  "source_commit": null,
+  "dirty": true,
+  "as_of": "2026-12-22T12:44:53.414Z",
+  "drafts": "hidden",
+  "instance_sha256": "ff22f33ccae826170d65ea48bd498d1abba1df8f74d4e3302a9ae6c51b6954eb",
+  "policy_sha256": "0c864fb927b3593837a85e7a6d23dda987e232844c6f295d0a2d5000f4ad2a80",
+  "people_sha256": "01755a5e3cf0b00cd93a6844a765547fff8c5e22e378098193e13044a9bb4721",
+  "ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ledger_entries": [],
+  "audiences": {
+    "registry": [],
+    "viewers": {
+      "public": [
+        "public"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "path": "rules/01-revenue-recognition.md",
+      "sha256": "1db4b4c8307d1db5c02c12b67bc5babb073d0d692d6a074ac92ccc6416f1acc8",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/02-personal-withdrawal.md",
+      "sha256": "d46925cc727fa343b7a7cddff0b8a2da5083f31d526d7e09a0ae78c1748f840a",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/03-internal-transfer.md",
+      "sha256": "e82046ffd14ecb138dc80f6a765214ce4ebce4c5a76bec759f3ea543d745aec2",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/04-receipt-required.md",
+      "sha256": "5df48ba85be095705617814b6e8346fbb29b74a80830df7d1feb4a878a68eb44",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/05-rent-period.md",
+      "sha256": "4c575cdbbc2e5987eddfa34e3bbc73cd02ed700e03b547be5941aab8f9270952",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/06-utilities-consumed.md",
+      "sha256": "58785d5702da375086e268de83ffac561ab44127c394c6020a813c0e0ea268a4",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/07-bank-charges.md",
+      "sha256": "8a606954775102b87ff0b65aeaf1bfc696175a5450b5bc814a2a164724ab5702",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/08-repairs-vs-improvements.md",
+      "sha256": "047212a301589388607864e2b086fd75f92f8d529ceee72cc1150360ec4db5d4",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/09-cogs-when-sold.md",
+      "sha256": "1d1b2dec6c2cf785c2eb68d7133ebf728e570255190c64983f160ec46aec1700",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/10-month-close-signoff.md",
+      "sha256": "d0a4d09745bcd4098b0d831c64041a8f4d6bb1d2ec0eee17c99d9435dcaa7b14",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/11-sales-when-made.md",
+      "sha256": "6c2a093f77fc940870feb14d28456b7abfdbaa050e777fab57a08ca4f2118e4c",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/12-cash-vs-credit-sales.md",
+      "sha256": "79173854e13706ec204d3b497d9ce24a6c5b888faf9fb757f0c5e66e8282e0ec",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/13-keep-receipts.md",
+      "sha256": "81d904cd24dbfb08ad7ae1a2901d75c2b2446223a4c67b59f8c457738ff68801",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/14-owner-signoff-before-close.md",
+      "sha256": "b08c0222bf87a3c6756456fab3edfff9720d1c75c634ff359df2b41bce9115fc",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/15-flag-unclear.md",
+      "sha256": "2974537d097ee0f4cf6d4b9367aa6f931870162f6c7c1adda95c116319cdfefe",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/16-owner-drawings-separate.md",
+      "sha256": "6322482dd3d8fd9114deb1322d825f35c5cf4f1479298e33b0b35d98e5f7817f",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/17-loan-split.md",
+      "sha256": "cb408dd9f9456a182d0ec19f47ee73fe34d4c1c0abb41cae7eacf409c5742de6",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/18-depreciation-monthly.md",
+      "sha256": "53cfc517dfc5b5f99ca3e8a0a986d1a0190228ad0f147fa175243dc947f8156d",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/19-bad-debts.md",
+      "sha256": "7fc81e04f31f7e7b4784a259caa9e84b0ba22c04c4cb9736918aa82d33b3160a",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rules/20-year-end-adjustments.md",
+      "sha256": "c300bb9ad6110e3678b06b66c46f523bbe3c90bd855c154c605d26c3d9b4e860",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    }
+  ],
+  "companions": [],
+  "assets": [],
+  "indexes": [
+    {
+      "path": "index.md",
+      "sha256": "8368c5545393e6d1f8c45bbcce29f0044c33c473aaa67f3cefa4a0b786b889ca"
+    },
+    {
+      "path": "rules/index.md",
+      "sha256": "396cd58e7308d5129df523c9aa21bc43228e1f6e47a7f89ddb11e6bc2576c5c1"
+    }
+  ],
+  "bundles": [
+    {
+      "viewer": "public",
+      "sha256": "d37b068548db9d30811a93d36c77a01e9e443c6a96f0d1c8ab2d72d908a1bd4f",
+      "files": 22
+    }
+  ]
+}
