@@ -1,5 +1,11 @@
 # Decision log
 
+## Step 10 decisions (2026-12-22)
+
+- Market size headline. Options: use the largest number found ($23B global market) vs smallest defensible ($600K SOM). Who decided: me, with the AI as co-founder. Why: a small honest number builds trust; a large top-down number is a guess. Evidence: `venture/docs/market.md` section 3. What would change it: interviews showing higher spend per shop.
+- Target valuation. Options: $1B venture scale vs $50M strong company. Who decided: me. Why: one market can't carry $1B; $50M is honest for a solo founder. Evidence: `venture/docs/market.md` section 6. What would change it: first 100 paying customers proving faster growth.
+- Verdict. Options: venture-scale market vs strong profitable company in smaller market vs change market. Who decided: me. Why: the evidence shows one market can't carry the target; expansion path exists but unproven. Evidence: `venture/docs/market.md` section 6. What would change it: interviews or first sales showing a bigger reachable market.
+
 ## Step 9 decisions (2026-12-22)
 
 - Problem hypothesis. Options: keep it broad ("small businesses hate bookkeeping") vs narrow and testable (owners of 1-3 shops, 6-10 hours/month, spot cash shortfalls 3 weeks late, paid overdraft fee). Who decided: me, with the AI as co-founder. Why: a narrow, testable statement tells me whom to interview and what would make me stop. Evidence: `venture/docs/problem.md`. What would change it: interviews showing the problem is rare, mild or already solved.
