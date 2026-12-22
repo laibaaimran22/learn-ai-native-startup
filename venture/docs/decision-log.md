@@ -29,6 +29,13 @@ My three biggest fears: finding a customer is hard, a mistake in the accounts, a
 
 All of these are estimates from my own experience. No customer has been asked yet.
 
+## Step 7 decisions (2026-12-22)
+
+- Body of work. Options: stay with Ledger Desk (bookkeeping for small retailers) vs choose my own vertical. Who decided: me. Why: I know the retail shop context and can reach owners. Evidence: `venture/docs/vertical-decision.md` section 1. What would change it: an expert or customer pointing to a better vertical.
+- Beachhead. Options: one area's single-shop owners (A) vs owners who buy from the same supplier (B) vs owners in a trade group (C). Who decided: me. Why: a trade group is the narrowest group I can reach and win first. Evidence: `venture/docs/vertical-decision.md` section 3. What would change it: finding a faster route to twenty owners.
+- Business model. Options: sell finished work (priced per close) vs sell software (a tool the customer runs). Who decided: me. Why: software scales to more users and costs less of my time; I am new, so a simpler first product is safer. Evidence: `venture/docs/vertical-decision.md` section 4. What would change it: customers preferring to pay for a finished result, or software that cannot be checked by an expert.
+- Entry route (PPP). Options: piggyback first vs native first. Who decided: me. Why: buyers' systems have stable APIs and marketplaces (QuickBooks, Xero), so piggyback first there; native first for spreadsheet and email users. Evidence: `venture/docs/vertical-decision.md` section 6. What would change it: new evidence about the vendors or the customers.
+
 ## Step 6 decisions (2026-12-22)
 
 - Eval judge model. Options: `gemini-3.5-flash-lite` (free tier, same family as one worker), `gemini-3-flash-preview` (503 UNAVAILABLE on this key), `gemini-2.5-flash` (retired for new users). Who decided: me, with the co-founder. Why: only the lite model answered reliably on the free tier on 22 December 2026. Evidence: `venture/toolkit/tiny-worker/eval-report.md`. What would change it: a free or paid model that is stronger and available, so the judge is not from the same family as the worker.
