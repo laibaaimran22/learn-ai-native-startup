@@ -13,7 +13,7 @@ Work through the rules in order. Stop at the first rule that settles it.
 2. **Is it ordinary and necessary for this business?** Ordinary means common and accepted in this field. Necessary means helpful and appropriate, not indispensable. If yes → **business**. Source: 26 U.S.C. § 162; IRS Publication 334, ch. 8. AI expert, verified against 26 U.S.C. § 162 and IRS Publication 334, ch. 8 (checked by me on 16 Dec 2026).
 3. **Is it mixed (part business, part personal)?** → split it. Record the business part as business and the personal part as personal, with the basis for the split (AI judgment). Source: IRS Publication 334, ch. 8 ("separate the personal part from the business part"). AI expert, verified against IRS Publication 334, ch. 8 (checked by me on 16 Dec 2026).
 4. **Was it paid from a business account but is personal spending?** → **personal**. The account used does not decide it. Source: IRS FAQ, "Income & Expenses 1", "I'm a sole proprietor and pay personal expenses out of my business bank account." AI expert, verified against IRS FAQ, Income & Expenses 1 (checked by me on 16 Dec 2026).
-5. **Is there no clear business purpose and no receipt or invoice?** → mark **needs review** and ask the owner. Do not guess. (AI judgment, not a source.)
+5. **Is there no clear business purpose and no receipt or invoice?** → mark **needs review** and ask the owner. Do not guess. Source: IRS Publication 583, "Supporting Documents", and IRS, "What kind of records should I keep" (records must show the amount, the date and the business purpose of an expense). AI expert, verified against IRS Publication 583 and IRS, "What kind of records should I keep" (checked by me on 16 Dec 2026). Asking the owner instead of guessing is AI judgment.
 
 ## Worked examples
 

@@ -1,6 +1,6 @@
 # Ledger Desk (working name)
 
-Body of work: keeping the books for independent retailers with one to three shops, closing by the fifth working day of each month.
+Body of work: keeping the books for independent retailers with one to three shops, closing by the fifth working day of each month. The owner sees this month's cash position on their phone, answers three unclear transactions in one tap, and watches the month close.
 
 Beachhead: owners in a trade group.
 

@@ -39,7 +39,7 @@ One result per input line, in input order:
 1. One line, one transaction, same amount and date → matched.
 2. Amounts differ → no match.
 3. Dates 3 days apart → matched; 4 days apart → no match.
-4. References both present and differ → no match.
+4. Both references present and differ → no match; both present and equal → matched.
 5. Two transactions with the same amount and date → ambiguous.
 6. Two lines of 500 and one transaction of 1000 → both no match (split payment).
 7. A refund line (-200) and a refund transaction (-200) → matched.

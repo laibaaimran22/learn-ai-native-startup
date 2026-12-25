@@ -3,7 +3,7 @@
 ## Checklist
 
 - [x] Does the code do only what the spec says? Yes. Matching, no guessing, no extra behaviour.
-- [x] Did Claude change a test to make it pass? No. I wrote all twelve tests by hand.
+- [x] Did Claude change a test to make it pass? No. I wrote all thirteen tests by hand.
 - [x] Is any case in the spec untested? No. Every numbered case in SPEC.md has a test.
 - [x] Empty input: `matchBankLines([], ...)` returns `[]`. Tested.
 - [x] Wrong type: TypeScript blocks it at compile time. No runtime check, which is fine for this step.

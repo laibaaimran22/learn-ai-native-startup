@@ -45,6 +45,16 @@ describe("matchBankLines", () => {
     expect(result[0]!.reason).toBe("no match");
   });
 
+  it("matches when both references are present and equal", () => {
+    const result = matchBankLines(
+      [line(1, 1000, "2026-12-01", { reference: "INV-1" })],
+      [tx("T1", 1000, "2026-12-01", { reference: "INV-1" })],
+      C,
+    );
+    expect(result[0]!.txId).toBe("T1");
+    expect(result[0]!.reason).toBe("matched");
+  });
+
   it("is ambiguous when two transactions could match the same line", () => {
     const result = matchBankLines(
       [line(1, 1000, "2026-12-01")],

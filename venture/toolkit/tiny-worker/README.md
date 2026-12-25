@@ -21,6 +21,7 @@ All data is made up. No key is needed for the tests.
 - `fixtures/answer-then-stop.json` — a hand-written run in the same shape, used by the dollar-cap test.
 - `fixtures/keeps-asking.json` — a made-up model that never answers, for the turn-cap test.
 - `test/loop.test.ts` — three tests: tool called once, turn cap, dollar cap.
+- `test/providers.test.ts` — one test: the free OpenAI-shaped route sends our tool and reads back a tool call, with a fake network.
 - `trace.json` — the trace of one real run. It appears after `npm run run`.
 
 ## The eval (step 6)
@@ -37,7 +38,7 @@ All data is made up. No key is needed for the tests.
 
 ```bash
 npm install     # or: bun install
-npm test        # the three tests, with no key and no network
+npm test        # the four tests, with no key and no network
 npm run typecheck
 npm run run     # one real run; needs a key in .env
 
@@ -63,9 +64,9 @@ A free run still counts tokens, but the money is zero. On a free key the five-ce
 
 ## The six words
 
-- **Model** — reads text and writes text. Claude is the model here.
-- **Token** — a piece of a word. You pay for input and output tokens.
-- **Tool** — a function our own code runs when the model asks. Here: `lookupCategories`.
+- **Model** — reads text and writes text. Gemini (`gemini-3.5-flash-lite`, free tier) is the model here for now.
+- **Token** — a small piece of text (a chunk of a word, a number or punctuation). The model reads and writes in tokens. On the free tier the money cost is $0, but tokens are still counted.
+- **Tool** — our own code, run only when the model asks. It is the means the model uses to do the work, such as research or a calculation. Here: `lookupCategories`, which lists the bakery's bookkeeping categories.
 - **Agent loop** — the model call in a loop, with our caps. It is `src/loop.ts`.
-- **MCP server** — a standard way to offer tools to many AI apps. Step 21 builds one.
+- **MCP server** — a standard way to give tools, resources and prompts to many AI apps at once (Claude, ChatGPT, our own worker). Step 21 builds one.
 - **AI Worker** — a loop made dependable: a job, tools, limits, a reviewer and a known cost per result.

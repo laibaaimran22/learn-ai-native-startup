@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger Desk prop</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, system-ui, sans-serif; background: #f5f5f7; color: #1d1d1f; }
+  .phone { max-width: 400px; margin: 0 auto; min-height: 100vh; background: #fff; padding: 20px 18px 40px; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .sub { font-size: 13px; color: #6e6e73; margin: 0 0 16px; }
+  .card { border: 1px solid #e5e5ea; border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+  .cash { font-size: 26px; font-weight: 700; margin: 4px 0 2px; }
+  .cashlabel { font-size: 12px; color: #6e6e73; }
+  .txn { border-top: 1px solid #f0f0f5; padding: 12px 0; }
+  .txn:first-child { border-top: none; }
+  .tname { font-size: 15px; font-weight: 600; }
+  .tmeta { font-size: 12px; color: #6e6e73; margin: 2px 0 8px; }
+  .tamt { font-size: 15px; font-weight: 600; float: right; }
+  .btns { display: flex; gap: 8px; }
+  .btn { flex: 1; padding: 10px 6px; border: 1px solid #d1d1d6; background: #fff; border-radius: 8px; font-size: 13px; cursor: pointer; }
+  .btn:hover { background: #f5f5f7; }
+  .btn.sel { background: #007aff; color: #fff; border-color: #007aff; }
+  .close { width: 100%; padding: 14px; background: #007aff; color: #fff; border: none; border-radius: 10px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 6px; }
+  .close:disabled { background: #b0b0b8; }
+  .done { text-align: center; padding: 40px 10px; }
+  .done h2 { font-size: 22px; margin: 0 0 8px; }
+  .done p { color: #6e6e73; font-size: 14px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <div id="screen1">
+    <h1>Ledger Desk</h1>
+    <p class="sub">March 2027, shop: "Raza Clothing"</p>
+
+    <div class="card">
+      <div class="cashlabel">Cash position this month (so far)</div>
+      <div class="cash">$4,120</div>
+      <div class="cashlabel">Sales $6,800 &nbsp;·&nbsp; Expenses $2,680</div>
+    </div>
+
+    <div class="card">
+      <div style="font-size:14px;font-weight:600;margin-bottom:6px;">3 unclear transactions</div>
+      <div class="txn">
+        <span class="tamt">$89.00</span>
+        <div class="tname">Card payment - "SM Traders"</div>
+        <div class="tmeta">12 Mar · no receipt found</div>
+        <div class="btns">
+          <button class="btn" data-txn="0" data-val="stock">Stock</button>
+          <button class="btn" data-txn="0" data-val="expense">Shop expense</button>
+          <button class="btn" data-txn="0" data-val="personal">Personal</button>
+        </div>
+      </div>
+      <div class="txn">
+        <span class="tamt">$240.00</span>
+        <div class="tname">Bank transfer - "Ali"</div>
+        <div class="tmeta">18 Mar · no note</div>
+        <div class="btns">
+          <button class="btn" data-txn="1" data-val="supplier">Supplier pay</button>
+          <button class="btn" data-txn="1" data-val="loan">Loan repayment</button>
+          <button class="btn" data-txn="1" data-val="other">Other</button>
+        </div>
+      </div>
+      <div class="txn">
+        <span class="tamt">$35.50</span>
+        <div class="tname">Cash withdrawal</div>
+        <div class="tmeta">22 Mar · ATM</div>
+        <div class="btns">
+          <button class="btn" data-txn="2" data-val="expense">Shop expense</button>
+          <button class="btn" data-txn="2" data-val="personal">Personal</button>
+          <button class="btn" data-txn="2" data-val="unsure">Not sure</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="close" id="closeBtn" disabled>Close the month</button>
+  </div>
+
+  <div id="screen2" class="hidden">
+    <div class="done">
+      <h2>March closed</h2>
+      <p>Cash position: $4,120<br>3 items resolved by you<br>Month closed on time.</p>
+      <p style="margin-top:18px;font-size:13px;">(Synthetic data. This is a prop, not a product.)</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  const answers = [null, null, null];
+  document.querySelectorAll('.btn').forEach(b => {
+    b.addEventListener('click', () => {
+      const i = Number(b.dataset.txn);
+      answers[i] = b.dataset.val;
+      b.parentElement.querySelectorAll('.btn').forEach(x => x.classList.remove('sel'));
+      b.classList.add('sel');
+      document.getElementById('closeBtn').disabled = answers.some(a => a === null);
+    });
+  });
+  document.getElementById('closeBtn').addEventListener('click', () => {
+    document.getElementById('screen1').classList.add('hidden');
+    document.getElementById('screen2').classList.remove('hidden');
+  });
+</script>
+</body>
+</html>

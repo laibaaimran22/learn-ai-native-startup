@@ -1,0 +1,28 @@
+# Codex permission rules for this fork (docs/your-coding-agent-and-github-desktop.md).
+# The founder commits, tags and pushes in GitHub Desktop; the AI never does.
+# Codex loads this file after you trust the .codex/ folder in the project.
+# Restart Codex after a change.
+
+prefix_rule(
+    pattern = ["git", "commit"],
+    decision = "forbidden",
+    justification = "The founder commits in GitHub Desktop; the AI never commits.",
+    match = [
+        "git commit -m \"step 1 done\"",
+    ],
+    not_match = [
+        "git status",
+    ],
+)
+
+prefix_rule(
+    pattern = ["git", "push"],
+    decision = "forbidden",
+    justification = "The founder pushes in GitHub Desktop; the AI never pushes.",
+    match = [
+        "git push origin main",
+    ],
+    not_match = [
+        "git status",
+    ],
+)

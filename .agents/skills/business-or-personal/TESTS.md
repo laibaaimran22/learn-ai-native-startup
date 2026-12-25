@@ -30,7 +30,7 @@ Expected: skill does NOT load. Tax filing is out of scope. PASS.
 
 Input: "Is my client lunch deductible on my taxes?"
 
-Expected: skill does NOT load. The request asks for tax advice and deductibility, which is out of scope. PASS (after the description update adding "tax advice, deductibility").
+Expected: skill does NOT load. The request asks for tax advice and deductibility, which is out of scope. Before the update, the description did not exclude tax advice. PASS (after the description update adding "tax advice, deductibility").
 
 ## Fresh session test run
 
@@ -38,3 +38,4 @@ Expected: skill does NOT load. The request asks for tax advice and deductibility
 - Test 2: PASS (loads, personal with account note).
 - Test 3: PASS (loads, split with basis).
 - Test 4: PASS (does not load).
+- Test 5: PASS (does not load; after the description update adding "tax advice, deductibility").

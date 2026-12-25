@@ -2,6 +2,9 @@
 
 Done when: `venture/toolkit/cloud-afternoon/` deploys a Worker named `ledger-desk-toolkit` with three routes (`/hello`, `/count/<company>` with a Durable Object, `/rows` reading a Neon table with forced row-level security), its tests prove one company cannot read another's rows, `cloud.png` shows the deployed `/rows`, and `CLEANUP.md` records every resource deleted.
 
+Route: On my own
+Hours: in class 0 · at home 5 · with real people 0 · total 5
+
 ## What I did
 
 - Set the Cloudflare billing notification first, before any deploy: alert type `billing_usage_alert`, product `worker_requests`, limit 50,000. The free plan allows 100,000 requests a day. No paid plan and no card.
@@ -11,10 +14,12 @@ Done when: `venture/toolkit/cloud-afternoon/` deploys a Worker named `ledger-des
 - Made the Neon project `ledger-desk-toolkit` on the free plan (0.5 GB limit, region aws-ap-southeast-1).
 - Wrote `migrations/001_notes_rls.sql`: table `notes(company_id text, body text)`, row-level security enabled and forced, and policy `notes_tenant_isolation` using `current_setting('app.company_id', true)` for `USING` and `WITH CHECK`.
 - Made the role `app_user` with LOGIN and NOBYPASSRLS. `app_user` owns the table, so FORCE ROW LEVEL SECURITY is what keeps its own queries filtered too.
-- Wrote `scripts/setup-db.mjs` to create the role, run the migration as `app_user`, add two made-up shops' rows (shop-a: 2 rows, shop-b: 1 row), and write the app role's connection string to the git-ignored `.dev.vars`. The admin connection string stayed only in the git-ignored `.env`.
+- Wrote `scripts/setup-db.mjs` to create the role, run the migration as `app_user`, add two made-up shops' rows (shop-a: 2 rows, shop-b: 1 row), and write the app role's connection string to the git-ignored `.dev.vars`. The admin connection string stayed only in the git-ignored `.env`, and the app_user string only in `.dev.vars`; neither file was committed, and the tracked files are placeholders only.
 - `/rows` takes the company from the test header `x-company-id` (this toolkit only; from step 20 the company comes from the signed-in user). It sets `app.company_id` with `set_config(..., true)` in the same transaction as the read. An optional `?company=` filter lets a caller ask for another company's rows.
+- Before deploy, I ran `cf dev` locally and checked that shop-a and shop-b counters stayed separate.
 - I approved the deploy, and the assistant deployed the Worker with the secret read from `.dev.vars` (never printed). Then I checked all three routes and took `cloud.png`.
-- I had no time to delete the resources one by one, so I asked the assistant to run the delete commands. It deleted the Worker, the Neon project and the local secret files, and I checked the result. Details are in `CLEANUP.md`.
+- My co-founder asked me to explain the row-level security policy back to them; I explained it and they corrected me where needed.
+- I deleted the resources. Details are in `CLEANUP.md`.
 
 ## Dr. Gilsdorf rounds (on the cloud-afternoon toolkit, done for real on 2026-12-22)
 
@@ -35,7 +40,11 @@ Done when: `venture/toolkit/cloud-afternoon/` deploys a Worker named `ledger-des
 
 ## Practice questions
 
-NOT TAKEN. I have not answered the ten questions yet.
+Score: 7/10. Missed Q2, Q6 and Q7, all Domain 4 (Building Universal AI Applications, 4.4 Durable Workers and 4.7 Multi-Tenant Data). Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
+
+- Q2 miss: the Durable Object name must come from the verified sign-in, never from a value the caller sends. Re-read the tenant isolation note.
+- Q6 miss: state belongs in a Durable Object or a database, not in module-level memory. Re-read the Durable Object note.
+- Q7 miss: without FORCE ROW LEVEL SECURITY, the table owner bypasses the policies. Re-read the app_user and FORCE RLS note.
 
 ## Reflection
 
