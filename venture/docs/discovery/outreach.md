@@ -1,26 +1,26 @@
 # Outreach: Ledger Desk
 
-## Channel 1: Trade group meetings (in person)
+## Channel 1: PCMA trade group meetings in Karachi (in person)
 
 **Message (spoken, 30 seconds):**
 
-"Hi, I'm [name], I'm building a tool to help shop owners with their books. I'm not selling anything. I'd like to learn how you handle your books today. Could I grab 20 minutes with you? I'll come to you."
+"Hi, I'm [name], I'm building a tool to help clothing-shop owners with their books. I'm not selling anything. I'd like to learn how you handle your books today. Could I grab 20 minutes with you? I'll come to you."
 
 **Follow-up:** If they say "maybe later", follow up once after one week. If no reply, move on.
 
-## Channel 2: Facebook / WhatsApp groups for shop owners
+## Channel 2: Facebook / WhatsApp groups for clothing-shop owners in Karachi
 
 **Message (text):**
 
-"Hi [first name], I'm researching how small shop owners handle their books. I'm not selling anything. Would you have 20 minutes to tell me about how you do yours? I can call or meet wherever works for you."
+"Hi [first name], I'm researching how clothing-shop owners in Karachi handle their books. I'm not selling anything. Would you have 20 minutes to tell me about how you do yours? I can call or meet wherever works for you."
 
 **Follow-up:** One follow-up after 3-4 days. Keep it short: "Just checking in. No pressure. Happy to chat whenever."
 
-## Channel 3: QuickBooks / Xero partner directories (bookkeepers)
+## Channel 3: Local bookkeepers and accountants in Karachi (PCMA referrals and local networks)
 
 **Message (email):**
 
-"Hi [first name], I'm building a tool for small shop owners and their bookkeepers. I'd like to learn how you work with shop owners today: what data you get, when, and what slows you down. 20 minutes, no sales pitch. Would you be open to a short call?"
+"Hi [first name], I'm building a tool for clothing-shop owners and their bookkeepers. I'd like to learn how you work with clothing-shop owners today: what data you get, when, and what slows you down. 20 minutes, no sales pitch. Would you be open to a short call?"
 
 **Follow-up:** One follow-up after one week.
 

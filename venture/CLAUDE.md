@@ -2,7 +2,7 @@
 
 Body of work: keeping the books for independent retailers with one to three shops, closing by the fifth working day of each month. The owner sees this month's cash position on their phone, answers three unclear transactions in one tap, and watches the month close.
 
-Beachhead: owners in a trade group.
+Beachhead: clothing-shop owners with one to three outlets in the Pakistan Cloth Merchants Association (PCMA), Karachi.
 
 Business model: sell software (a tool the customer runs).
 

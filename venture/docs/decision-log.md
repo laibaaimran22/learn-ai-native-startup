@@ -4,6 +4,12 @@
 
 - Weekly time. Options: keep 6–9 hours per week vs change to 10–15 hours per week (the value already in `venture/docs/founders.md`). Who decided: me. Why: I rechecked Step 00 and I can give 10–15 hours a week; 6–9 was below the about-10-hour recommendation. Evidence: `step-00-readiness-check/NOTES.md`, `venture/founder-bio.md`, `venture/docs/founders.md`. What would change it: my available time changing again; I will record it here and revisit the beachhead and scope.
 
+## Step 10 and Step 11 update (2026-12-26)
+
+- Market focus. Options: keep the US market numbers vs resize for Pakistan. Who decided: me. Why: the Step 7 beachhead is clothing-shop owners in Karachi, Pakistan, so the US numbers no longer matched. Evidence: `venture/docs/market.md` sections 3 and 6; `venture/docs/vertical-decision.md` section 3. What would change it: interviews or sales showing a bigger reachable market in another country.
+- Market size headline (update). Options: keep the old US $600K SOM vs resize bottom-up for Pakistan. Who decided: me. Why: the new Pakistan clothing-shop numbers give TAM $9.6M, SAM $0.96M and SOM $60K; $60K is the smallest defensible number. Evidence: `venture/docs/market.md` section 3. What would change it: interviews showing higher spend per shop or a larger reachable share.
+- Beachhead trade group. Options: Pakistan Cloth Merchants Association (PCMA), Karachi vs another local traders' association vs keep the group generic. Who decided: me, with the AI's suggestion from public sources. Why: PCMA is a real Karachi cloth merchants' association whose member list includes retailers, and it matches the clothing-shop beachhead. Access to meetings and the member list is not confirmed yet. Evidence: PCMA website (http://pakistanclothmerchantsassociation.com/); TIPP listing (https://tipp.gov.pk/site/display/203); `venture/docs/discovery/target-profile.md`. What would change it: no access to PCMA members, or finding a clothing-retail-specific group.
+
 ## Step 14 decisions (2026-12-22)
 
 - Core interaction. Options: show the full month's report vs show only the cash position and three unclear transactions vs show a chat that asks questions. Who decided: me, with the AI as co-founder. Why: the cash position answers "no way to see this month's cash position before the month ends" and the three questions are the one exchange the solution depends on; a full report is MVP work. Evidence: `venture/docs/solution-concept.md`. What would change it: five sessions showing owners need something else first.
@@ -20,7 +26,7 @@
 
 ## Step 11 decisions (2026-12-22)
 
-- Target profile priority. Options: reach all shop owners at once vs start with trade group members. Who decided: me. Why: trade group members are easiest to reach, trust each other, and a referral from one opens the next. Evidence: `venture/docs/discovery/target-profile.md`. What would change it: finding a faster route to twenty owners outside the trade group.
+- Target profile priority. Options: reach all shop owners at once vs start with PCMA clothing-shop members in Karachi. Who decided: me. Why: trade group members are easiest to reach, trust each other, and a referral from one opens the next. Evidence: `venture/docs/discovery/target-profile.md`. What would change it: finding a faster route to twenty owners outside PCMA.
 - Interview guide audit. Options: keep original questions vs accept all rewrites. Who decided: me. Why: all ten rewrites made questions more past-focused and less leading. Evidence: `venture/docs/discovery/interview-guide.md`. What would change it: pilot interviews showing a rewrite confuses people.
 
 ## Step 10 decisions (2026-12-22)
@@ -73,10 +79,10 @@ All of these are estimates from my own experience. No customer has been asked ye
 
 ## Step 7 decisions (2026-12-22)
 
-- Body of work. Options: stay with Ledger Desk (bookkeeping for small retailers) vs choose my own vertical. Who decided: me. Why: I know the retail shop context and can reach owners. Evidence: `venture/docs/vertical-decision.md` section 1. What would change it: an expert or customer pointing to a better vertical.
-- Beachhead. Options: one area's single-shop owners (A) vs owners who buy from the same supplier (B) vs owners in a trade group (C). Who decided: me. Why: a trade group is the narrowest group I can reach and win first. Evidence: `venture/docs/vertical-decision.md` section 3. What would change it: finding a faster route to twenty owners.
+- Body of work. Options: stay with Ledger Desk (bookkeeping for small retailers) vs choose my own vertical. Who decided: me. Why: I know the retail shop context and can reach clothing-shop owners through a trade group. Evidence: `venture/docs/vertical-decision.md` section 1. What would change it: an expert or customer pointing to a better vertical.
+- Beachhead. Options: one area's single-shop owners (A) vs owners who buy from the same supplier (B) vs clothing-shop owners in the Pakistan Cloth Merchants Association (PCMA), Karachi (C). Who decided: me, with the AI's suggestion from public sources. Why: PCMA is a real Karachi cloth merchants' association whose member list includes retailers, and clothing shops match the first customer I described in Step 1. Access to meetings and the member list is not confirmed yet. Evidence: `venture/docs/vertical-decision.md` section 3; `venture/docs/discovery/target-profile.md`; PCMA website (http://pakistanclothmerchantsassociation.com/); TIPP listing (https://tipp.gov.pk/site/display/203). What would change it: no access to PCMA members, or finding a clothing-retail-specific group.
 - Business model. Options: sell finished work (priced per close) vs sell software (a tool the customer runs). Who decided: me. Why: software scales to more users and costs less of my time; I am new, so a simpler first product is safer. Evidence: `venture/docs/vertical-decision.md` section 4. What would change it: customers preferring to pay for a finished result, or software that cannot be checked by an expert.
-- Entry route (PPP). Options: piggyback first vs native first. Who decided: me. Why: buyers' systems have stable APIs and marketplaces (QuickBooks, Xero), so piggyback first there; native first for spreadsheet and email users. Evidence: `venture/docs/vertical-decision.md` section 6. What would change it: new evidence about the vendors or the customers.
+- Entry route (PPP). Options: piggyback first vs native first vs hybrid. Who decided: me. Why: buyers use many systems, including spreadsheets and email; native first avoids a vendor review blocking the first pilot, and QuickBooks/Xero adapters can be added later. Evidence: `venture/docs/vertical-decision.md` section 6. What would change it: evidence that most buyers run one system with a stable API and marketplace, or demand for piggyback first.
 
 ## Step 6 decisions (2026-12-22)
 

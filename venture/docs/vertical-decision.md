@@ -12,20 +12,20 @@ Keeping the books for independent retailers with one to three shops, and closing
 | --- | --- | --- | --- |
 | 1 | One body of work, not an industry | 2 | "Keeping the books for independent retailers with one to three shops, closing by the fifth working day" names one job for one buyer. |
 | 2 | Recurs often enough to matter | 2 | Shops need bookkeeping every month to see profit or loss. (assertion; verify with an owner) |
-| 3 | Costs the buyer real time or money today | 2 | Owners do the bookkeeping themselves, so it costs their time. (assertion; verify with an owner) |
-| 4 | A buyer with a budget can say yes without a committee | 2 | The shop owner decides alone. (assertion; verify with an owner) |
-| 5 | Reach at least twenty buyers in a month | 1 | I plan to visit 20 shop owners where they buy goods. (plan, not evidence; verify in step 11) |
+| 3 | Costs the buyer real time or money today | 2 | Owners do the bookkeeping themselves, hire a part-time bookkeeper, or fall behind, so the work costs time or money. (assertion; verify with an owner) |
+| 4 | A buyer with a budget can say yes without a committee | 2 | The shop owner is the budget holder and decides alone. (assertion; verify with an owner) |
+| 5 | Reach at least twenty buyers in a month | 1 | I plan to meet 20 clothing-shop owners through the Pakistan Cloth Merchants Association (PCMA) in Karachi in one month. (plan, not evidence; verify access in step 11) |
 | 6 | A person can check the output | 2 | A bookkeeper or the owner can check the books. (assertion; verify with an owner) |
-| 7 | Get the data, with rights to use it | 0 | The data is personal; owners will not share it unless you work there. Open question for step 9 or 12: how do you earn trust and get data access? Proposed route: work at the shop to earn trust. |
-| 8 | Committed domain expert, or AI as expert with route to signature | 1 | No expert on the team. Using AI as expert, with rules verified against primary sources, and a route to a qualified person's signature before customers rely on the work. |
+| 7 | Get the data, with rights to use it | 1 | Open question for steps 9 and 12: will owners share their bank transactions, receipts and books, and with what rights? I do not know yet; I have not asked an owner. Proposed route: work at the shop to earn trust. |
+| 8 | Committed domain expert, or AI as expert with route to signature | 1 | No expert on the team. Using AI as expert, with rules verified against primary sources. Named route to signature: the customer's own professional signs before the first pilot relies on the output (see `venture/docs/review-contract.md`). |
 
-Total: 12 of 16. Tests 5 and 7 are the weak ones.
+Total: 13 of 16. Tests 5, 7 and 8 are the weak ones.
 
-Evidence status: scores 2 on tests 2, 3, 4 and 6 rest on my own statements, not on a source or a conversation. I must verify them with real owners in steps 9, 10 and 12. Score 1 on test 5 is a plan, not evidence.
+Evidence status: scores 2 on tests 2, 3, 4 and 6 rest on my own statements, not on a source or a conversation. I must verify them with real owners in steps 9, 10 and 12. Score 1 on test 5 is a plan, score 1 on test 7 is an open question, and test 8 relies on the AI-expert route with no expert yet.
 
 ## 3. The beachhead
 
-Owners in a trade group: the narrowest first group you can reach and win.
+Owners of clothing shops with one to three outlets who are members of the Pakistan Cloth Merchants Association (PCMA) in Karachi. PCMA includes wholesalers and retailers, so I will filter for retail shops. I plan to reach them at PCMA meetings and through referrals from members, aiming for 20 in one month. Access to the member list and meetings is still to be confirmed before outreach. Source: PCMA website (http://pakistanclothmerchantsassociation.com/) and the TIPP trade association list (https://tipp.gov.pk/site/display/203).
 
 ## 4. Work or software
 
@@ -45,15 +45,15 @@ What would change my mind:
 
 Strongest objection (from the sceptical investor): the buyer has no money and no urgency. An independent shop runs on thin margins; bookkeeping is a cost, not a growth lever.
 
-My answer: the buyer does the bookkeeping themselves today, so it costs their time (test 3). The pitch is giving that time back, not selling growth. If no owner names bookkeeping as a top pain, this vertical fails.
+My answer: many buyers do the bookkeeping themselves today, so it costs their time (test 3). The pitch is giving that time back, not selling growth. If no owner names bookkeeping as a top pain, this vertical fails.
 
 ## 6. The entry route (piggyback protocol pivot)
 
 PPP four questions for the systems buyers already run (accounting tools, spreadsheets, email):
 
 1. API maturity: partial. QuickBooks and Xero have stable APIs; spreadsheets and email do not.
-2. Marketplace presence: yes for QuickBooks and Xero (their app stores); no for spreadsheets and email.
+2. Marketplace presence: yes for QuickBooks and Xero (QuickBooks App Store and Xero App Store); no for spreadsheets and email.
 3. Fragmentation: high. Buyers use many different systems.
 4. AI applicability: yes. Bookkeeping rules and the chart of accounts can be checked against a rule.
 
-Route chosen (draft, to revisit at each gate): piggyback first where APIs and marketplaces exist (QuickBooks, Xero); native first for spreadsheet and email users. Revisit at each gate.
+Route chosen (draft, to revisit at each gate): native first for the MVP. Build my own records first, then add QuickBooks and Xero adapters in step 45. Reasons: buyers use many systems, including spreadsheets and email; starting native avoids a vendor review blocking the first pilot. Revisit at each gate.

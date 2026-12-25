@@ -4,7 +4,7 @@
 
 Say this before starting:
 
-"I'm [name]. I'm building a tool for shop owners and I'm trying to understand how people handle their books today. This is not a sales call. I'd like to take notes during our conversation. Is that okay?
+"I'm [name]. I'm building a tool for clothing-shop owners in Karachi and I'm trying to understand how people handle their books today. This is not a sales call. I'd like to take notes during our conversation. Is that okay?
 
 I won't record your name or your business name in my notes. I'll use an ID like I-01. I'll only use what you tell me to understand the problem better. You can stop at any time, and you can skip any question.
 
