@@ -5,8 +5,9 @@ Done when: `venture/toolkit/match-bank-line/` has a SPEC.md with at least six ca
 ## What I did
 
 - Wrote SPEC.md by hand: 11 cases, including two possible matches, a split payment, a refund, a foreign currency, reuse, and empty inputs.
-- Wrote 12 tests by hand in match.test.ts, one per case.
+- Wrote 12 tests by hand in match.test.ts, one or more per case.
 - Let the code be written to the spec and tests. All 12 pass.
+- Test-first redo (25 Dec 2026): the original commit `50e0e5b` put the spec, tests, code and review in one commit, so the history did not show the order. I redid the order: commit `6826439` has `SPEC.md` and `match.test.ts` with no `match.ts` (I ran `vitest`: it failed with "Failed to load url ./match.ts ... Does the file exist?"), and the commit after it adds `match.ts` and `REVIEW.md`; all 12 tests pass. The test file did not change in the redo.
 - Reviewed match.ts with the checklist and wrote REVIEW.md. Three mistakes I caught are listed there.
 
 ## Dr. Gilsdorf rounds (on SPEC.md)
