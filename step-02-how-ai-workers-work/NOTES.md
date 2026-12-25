@@ -1,6 +1,6 @@
 # Step 02: How AI Workers Work — NOTES
 
-Done when: `venture/toolkit/tiny-worker/` runs one tool in a loop with a five-turn cap and a five-cent cap, writes a trace of every call, and its three tests pass from a recorded answer with no key.
+Done when: `venture/toolkit/tiny-worker/` runs one tool in a loop with a five-turn cap and a five-cent cap, writes a trace of every call, and its four tests pass with no key.
 
 ## What I did
 
@@ -8,7 +8,7 @@ Done when: `venture/toolkit/tiny-worker/` runs one tool in a loop with a five-tu
 - Added a free model route, because I do not use paid keys.
 - The loop stops three ways: the model answers, five turns are used, or the run costs more than five cents.
 - Each call's input tokens, output tokens, cost and time go into a trace.
-- Three tests run from recorded answers with no key and no network: tool called once, turn cap, dollar cap.
+- Four tests run with no key and no network: three loop tests from recorded answers (tool called once, turn cap, dollar cap) and one providers test with a fake network (the free OpenAI-shaped route sends the tool and reads back a tool call).
 - The tool input is typed with Zod, and the tool name and description say what it does and when to use it.
 
 ## Free route (no paid key)
@@ -43,11 +43,11 @@ Score: 9/11. Missed: Q3, Q4 — both Domain 4 (Building Universal AI Application
 
 ## The six words, in my own words
 
-- **Model:** the part that reads my words and writes new words. Claude is my model.
-- **Token:** a small piece of a word. I pay for the tokens I send in and the tokens that come back.
-- **Tool:** my own code, run only when the model asks. Here it lists the bakery's bookkeeping categories.
+- **Model:** reads text and writes text. It predicts the next token from the text it has, and shows us the result. For now I use Gemini (`gemini-3.5-flash-lite`, free tier).
+- **Token:** a small piece of text (a chunk of a word, a number or punctuation). The model reads and writes in tokens. On the free tier the money cost is $0, but tokens are still counted.
+- **Tool:** my own code, run only when the model asks. It is the means the model uses to do the work, such as research or a calculation. Here it lists the bakery's bookkeeping categories.
 - **Agent loop:** a model call inside a loop. The model asks for a tool, my code runs it, the result goes back, and it stops when the model answers or a cap is hit.
-- **MCP server:** a standard way to give tools to many AI apps at once (Claude, ChatGPT, my own worker). I build one in step 21.
+- **MCP server:** a standard way to give tools, resources and prompts to many AI apps at once (Claude, ChatGPT, my own worker). I build one in step 21.
 - **AI Worker:** a loop made dependable. It has a job, tools, memory, limits, a reviewer and a known cost per result.
 
 ## Dr. Gilsdorf rounds (on the tool description and the loop comments)
