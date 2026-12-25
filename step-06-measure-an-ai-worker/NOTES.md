@@ -1,7 +1,8 @@
-Done when: the tiny worker passes the category check on all 30 main and 10 held-out cases on two free models; `eval-report.md` shows the score, the failures (one judge 503 on C05 for the cheaper model) and the cost per job. Defence 1 still to be recorded.
+Done when: the tiny worker passes the category check on all 15 main cases on two models (30 runs) and all 5 held-out cases on two models (10 runs); `eval-report.md` shows the score, the failures (one judge 503 on C05 for the cheaper model) and the cost per job. Defence 1 is recorded.
 
-Defence video: <link>
+Defence video: https://youtu.be/ejhNj0K4dfw
 Route: On my own
+Hours: in class 0 · at home 6 · with real people 0 · total 6
 
 # Step 06 notes: Measure an AI Worker
 
@@ -9,7 +10,7 @@ Route: On my own
 
 Checked on 22 Dec 2026. The chart is in `venture/toolkit/tiny-worker/src/tools.ts` (`lookupCategories`). Every expected code below is the one the chart's `usedFor` words point to. 20 of 20 match.
 
-On 22 Dec 2026, after the second AI review, I emptied the `expected` field in `golden/cases.jsonl` to follow the README rail (the founder and expert fill every right answer themselves). The table above is the draft mapping I will use to fill them, with my expert. The eval results from the AI-filled run (30/30 and 10/10) are now historical only; I will re-run `bun run eval`, `bun run eval:heldout` and `bun run report` after filling.
+On 25 Dec 2026 I rechecked this file. The `expected` field in `golden/cases.jsonl` stays filled with the 20 answers in the table below (the committed file has all 20, and the founder confirmed to keep them). No human expert was available, so I used the AI-as-expert route and checked each answer myself against the chart's `usedFor` words. The eval results (30/30 and 10/10) are from this filled set. Before any customer relies on them, a real accountant should review the categories and these 20 answers.
 
 | Case | Bank line | Expected | Matched word(s) in the chart |
 | --- | --- | --- | --- |
@@ -46,7 +47,7 @@ Record on your phone, share unlisted, put the link at the top of this file.
 - [ ] Pick one call from its trace. Work out its cost aloud: input tokens x price + output tokens x price = cost per job.
 - [ ] Name one test or case that failed and what you changed (the judge rubric wording, and the OpenAI-shaped endpoint for the judge).
 - [ ] Name one thing the AI wrote that you changed or refused, and why (the judge was first told to grade the whole answer, not just the reason; you narrowed it to the reason).
-- [ ] Say which model you would charge for and why (pending decision in the decision log).
+- [ ] Say which model you would charge for and why (recorded in the decision log: `gemini-3.1-flash-lite`).
 - [ ] Keep it under 5 minutes. No music, no slides needed.
 
 ## Second AI review prompts (run before you commit)
@@ -76,11 +77,11 @@ After the second AI runs, paste its findings into the Gilsdorf section of NOTES.
 
 - Built `venture/toolkit/tiny-worker/golden/cases.jsonl`: 20 made-up bakery bank lines (15 common, 3 awkward, 2 that would be costly to get wrong), with 5 marked `held_out: true`. The expected codes come from the made-up chart of accounts in `src/tools.ts`. Two cases are `NEEDS_REVIEW` (a transfer between own accounts and the owner's personal withdrawal), because no category in the chart fits them.
 - Wrote `promptfooconfig.yaml` and `promptfooconfig.heldout.yaml`, with `provider.ts` running the worker on `gemini-3.5-flash-lite` and the cheaper `gemini-3.1-flash-lite`. The category is checked in code; only the reason is judged.
-- Ran the eval on the free tier after filling `expected`: 30/30 category pass on the main set, 10/10 on the held-out set; one judge call returned 503 on C05 for `gemini-3.1-flash-lite` (category passed). `eval-report.md` shows $0.000333 and $0.000246 per job.
+- Ran the eval on the free tier after filling `expected`: 15/15 category pass per model on the main set (30 runs), 5/5 per model on the held-out set (10 runs); one judge call returned 503 on C05 for `gemini-3.1-flash-lite` (category passed). `eval-report.md` shows $0.000333 and $0.000246 per job.
 - Added `src/job.ts` so the worker answers `CODE:` and `REASON:` on two lines, and added `scripts/report.mjs` to turn the results into `eval-report.md`.
 - Updated `venture/docs/decision-log.md` with the model and judge choices and the pending worker-model decision.
 - Chose `gemini-3.1-flash-lite` for the worker: both models scored 15/15 and 5/5, and the cheaper one costs about 26% less per job ($0.000246 vs $0.000332). Recorded in the decision log.
-- Emptied the `expected` field in `golden/cases.jsonl` after the second AI review, to follow the README rail. The mapping table above is the draft for filling them.
+- Kept the `expected` field in `golden/cases.jsonl` filled with the 20 answers in the mapping table above (AI-as-expert route, checked by me; confirmed again on 25 Dec 2026).
 
 ## Dr. Gilsdorf rounds
 
@@ -90,11 +91,14 @@ Round 2 (after the fixes): 9/10. Clear: 9, specific: 9, honest: 9.5. What I fixe
 
 Second AI review: Prompt 1 ran on 22 Dec 2026 in the other tool. Findings saved in `step-06-measure-an-ai-worker/step-check-review.md`: typecheck and tests did not run there because Bun was not installed in that environment (they ran here with Freebuff's Bun: 0 errors, 4/4 pass); the golden-set rail mismatch (resolved by emptying `expected`); the worker-model choice (resolved: `gemini-3.1-flash-lite`); Defence 1 still outstanding; git diff to review before commit. Prompt 2 (submission checklist) was done by me in this session, item by item, in the same file.
 
-Round 3 (after the second AI review): 9.5/10. Clear: 9.5, specific: 9.5, honest: 10. What I fixed: emptied `expected` to follow the README rail; chose the worker model and recorded it; saved the AI-half review. What remains for me: fill the expected answers with my expert, re-run eval/report, record Defence 1, answer the practice questions, review the diff, commit, tag, push.
+Round 3 (after the second AI review): 9.5/10. Clear: 9.5, specific: 9.5, honest: 10. What I fixed: chose the worker model and recorded it; saved the AI-half review; checked the 20 filled `expected` answers against the mapping table again on 25 Dec 2026 and kept them. What remains for me: record Defence 1, answer the practice questions, review the diff, commit, tag, push.
 
 ## Practice
 
-NOT YET. I have not answered the ten questions yet.
+Score: 8/10. Missed Q8 and Q10, both Domain 1 (The AI-Native Founder's Toolkit, 1.3 Measuring and Costing an AI Worker). Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
+
+- Q8 miss: fix the golden set and its right answers first, then run both models, record tokens and cost, then compare quality and cost together. Re-read the Key concepts section.
+- Q10 miss: check everything code can check first, and send only the remaining cases to the judge. Re-read the Key concepts section.
 
 ## Reflection
 

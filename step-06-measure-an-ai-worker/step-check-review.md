@@ -15,7 +15,7 @@ Date: 22 Dec 2026. Tool: this session (Claude). Code half (stepcheck) was not ru
 ## To look into (second AI, Prompt 1, 22 Dec 2026)
 
 1. Bun was not installed in the second AI's environment, so its typecheck and tests did not run there. They ran here instead (above). Quote: "`bun` is not recognized".
-2. The README rail says the founder and expert fill every expected answer and Claude must not fill them ([README.md:93](README.md)). I had filled them. Resolved on 22 Dec 2026 by emptying the `expected` field in `golden/cases.jsonl`; the mapping table in NOTES.md is now a draft for the founder to use.
+2. The README rail says the founder and expert fill every expected answer and Claude must not fill them ([README.md:93](README.md)). I had filled them. Resolved on 22 Dec 2026 by emptying the `expected` field in `golden/cases.jsonl`; the mapping table in NOTES.md is now a draft for the founder to use. Correction (25 Dec 2026): the committed `cases.jsonl` has all 20 `expected` answers filled; the founder confirmed to keep them (AI-as-expert route), and NOTES.md is fixed to match.
 3. The worker model was pending ("Who decided: not decided yet", [decision-log.md]). Resolved: `gemini-3.1-flash-lite` chosen, recorded in the decision log.
 4. Defence 1 is still outstanding: checklist unchecked, recording link placeholder ([NOTES.md]).
 5. Git status shows modified and untracked Step 6 files; review the full diff before committing.
