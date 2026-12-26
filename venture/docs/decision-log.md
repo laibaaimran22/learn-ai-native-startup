@@ -6,9 +6,9 @@
 
 ## Step 10 and Step 11 update (2026-12-26)
 
-- Market focus. Options: keep the US market numbers vs resize for Pakistan. Who decided: me. Why: the Step 7 beachhead is clothing-shop owners in Karachi, Pakistan, so the US numbers no longer matched. Evidence: `venture/docs/market.md` sections 3 and 6; `venture/docs/vertical-decision.md` section 3. What would change it: interviews or sales showing a bigger reachable market in another country.
-- Market size headline (update). Options: keep the old US $600K SOM vs resize bottom-up for Pakistan. Who decided: me. Why: the new Pakistan clothing-shop numbers give TAM $9.6M, SAM $0.96M and SOM $60K; $60K is the smallest defensible number. Evidence: `venture/docs/market.md` section 3. What would change it: interviews showing higher spend per shop or a larger reachable share.
-- Beachhead trade group. Options: Pakistan Cloth Merchants Association (PCMA), Karachi vs another local traders' association vs keep the group generic. Who decided: me, with the AI's suggestion from public sources. Why: PCMA is a real Karachi cloth merchants' association whose member list includes retailers, and it matches the clothing-shop beachhead. Access to meetings and the member list is not confirmed yet. Evidence: PCMA website (http://pakistanclothmerchantsassociation.com/); TIPP listing (https://tipp.gov.pk/site/display/203); `venture/docs/discovery/target-profile.md`. What would change it: no access to PCMA members, or finding a clothing-retail-specific group.
+- Market focus. Options: keep the US market numbers vs resize for Pakistan. Who decided: me, before AI. Why: the Step 7 beachhead is clothing-shop owners in Karachi, Pakistan, so the US numbers no longer matched. Evidence: `venture/docs/market.md` sections 3 and 6; `venture/docs/vertical-decision.md` section 3. What would change it: interviews or sales showing a bigger reachable market in another country.
+- Market size headline (update). Options: keep the old US $600K SOM vs resize bottom-up for Pakistan. Who decided: me, before AI. Why: the new Pakistan clothing-shop numbers give TAM $9.6M, SAM $0.96M and SOM $60K; $60K is the smallest defensible number. Evidence: `venture/docs/market.md` section 3. What would change it: interviews showing higher spend per shop or a larger reachable share.
+- Beachhead trade group. Options: Pakistan Cloth Merchants Association (PCMA), Karachi vs another local traders' association vs keep the group generic. Who decided: me, before AI (AI suggested PCMA from public sources). Why: PCMA is a real Karachi cloth merchants' association whose member list includes retailers, and it matches the clothing-shop beachhead. Access to meetings and the member list is not confirmed yet. Evidence: PCMA website (http://pakistanclothmerchantsassociation.com/); TIPP listing (https://tipp.gov.pk/site/display/203); `venture/docs/discovery/target-profile.md`. What would change it: no access to PCMA members, or finding a clothing-retail-specific group.
 
 ## Step 14 decisions (2026-12-22)
 
@@ -31,9 +31,9 @@
 
 ## Step 10 decisions (2026-12-22)
 
-- Market size headline. Options: use the largest number found ($23B global market) vs smallest defensible ($600K SOM). Who decided: me, with the AI as co-founder. Why: a small honest number builds trust; a large top-down number is a guess. Evidence: `venture/docs/market.md` section 3. What would change it: interviews showing higher spend per shop.
-- Target valuation. Options: $1B venture scale vs $50M strong company. Who decided: me. Why: one market can't carry $1B; $50M is honest for a solo founder. Evidence: `venture/docs/market.md` section 6. What would change it: first 100 paying customers proving faster growth.
-- Verdict. Options: venture-scale market vs strong profitable company in smaller market vs change market. Who decided: me. Why: the evidence shows one market can't carry the target; expansion path exists but unproven. Evidence: `venture/docs/market.md` section 6. What would change it: interviews or first sales showing a bigger reachable market.
+- Market size headline. Options: use the largest number found ($23B global market) vs smallest defensible ($600K SOM). Who decided: me, before AI (AI as co-founder). Why: a small honest number builds trust; a large top-down number is a guess. Evidence: `venture/docs/market.md` section 3. What would change it: interviews showing higher spend per shop.
+- Target valuation. Options: $1B venture scale vs $50M strong company. Who decided: me, before AI. Why: one market can't carry $1B; $50M is honest for a solo founder. Evidence: `venture/docs/market.md` section 6. What would change it: first 100 paying customers proving faster growth.
+- Verdict. Options: venture-scale market vs strong profitable company in smaller market vs change market. Who decided: me, before AI. Why: the evidence shows one market can't carry the target; expansion path exists but unproven. Evidence: `venture/docs/market.md` section 6. What would change it: interviews or first sales showing a bigger reachable market.
 
 ## Step 9 decisions (2026-12-22)
 

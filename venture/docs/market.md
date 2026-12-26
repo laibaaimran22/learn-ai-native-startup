@@ -168,7 +168,7 @@ Source: `venture/docs/vertical-decision.md` test 4 (budget holder decides withou
 | # | Trend | Type | Effect | Source |
 |---|---|---|---|---|
 | 1 | FBR e-invoicing is mandatory for sales-tax-registered persons. Finance Act 2026 penalties go up to PKR 1 million or 5% of the tax amount, or PKR 5 million for repeated failure, and can suspend registration. | Regulatory | Mixed, mostly tailwind: creates record-keeping work for registered shops. Small unregistered clothing shops may be outside this rule, so do not assume it pulls them in. | https://fbr.gov.pk/faqs/173967/173969 and https://aliphmarketing.com/guides/accounting-software-pakistan |
-| 2 | Digital payments reached 92% of retail payment transactions by volume in FY26. QR-enabled merchants rose to 3.8 million; e-commerce merchants reached 23,356. | Technological | Tailwind: more sales leave digital records that can be reconciled, so bookkeeping is less dependent on paper. | https://www.sbp.org.pk/assets/document/publications/Annual-Payment-Systems-Review-FY26.pdf |
+| 2 | Digital payments reached 92% of retail payment transactions by volume in FY26. QR-enabled merchants rose to 3.8 million; e-commerce merchants reached 23,356. | Technological | Tailwind: more sales leave digital records that can be reconciled, so bookkeeping is less dependent on paper. | https://www.sbp.org.pk/assets/document/publications/Annual-Payment-Systems-Review-FY26.pdf (official; may need a browser) and https://www.dawn.com/news/2035291 |
 | 3 | Pakistan is digital by transaction count, but cash still dominates value. Some informal merchants worry digital records and still feel safer with cash. | People | Headwind: owners may not trust or want an AI tool to read their records. Trust and privacy are adoption barriers. | https://mobilinkbank.com/assets/documents/Microinsights_Issue_9_-_Beyond_Cashless.pdf |
 
 ---
@@ -195,7 +195,7 @@ One clothing vertical cannot carry 16,667 customers. Even the whole clothing ver
 
 1. **Beachhead (year 1):** PCMA clothing shops in Karachi. Assume 200 shops. Potential revenue at our price: $120,000/year. This proves the product and the channel.
 2. **Adjacent market 1 (year 2-3):** all independent clothing shops in Pakistan: 56,276 shops. At $600/year, TAM is about $33.8M. A 10% SAM is 5,628 shops, about $3.38M/year. Same job, same buyer type, new city and trade group.
-3. **Adjacent market 2 (year 3-5):** all independent retail shops in Pakistan: 2,779,899 shops. At $600/year, 0.6% share is about 16,667 customers, or $10M/year. This is the step that could carry the $50M target, but it assumes many kinds of shops need the same product and will pay $50/month. That is unproven.
+3. **Adjacent market 2 (year 3-5):** all independent retail shops in Pakistan: 2,779,899 shops. At $600/year, 0.6% share is about 16,679 customers (2,779,899 × 0.006), close to the 16,667 the target needs, or about $10M/year. This is the step that could carry the $50M target, but it assumes many kinds of shops need the same product and will pay $50/month. That is unproven.
 4. **Adjacent market 3 (year 4-5):** restaurants and cafes in Pakistan: 57,413 restaurants (97.8% independent) and 9,545 cafes. At $600/year, 1% share is about 657 customers, or about $0.39M/year. This diversifies but is too small to carry alone.
 
 ### Sceptical investor's argument (the opposite)
