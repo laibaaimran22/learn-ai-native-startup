@@ -6,18 +6,19 @@ status: stable
 order: 20
 generated:
   by: human:founder
-  at: 2026-12-22T12:00:00Z
+  at: 2026-12-26T08:28:10Z
 ksor:
+  owner: human:founder
   audience: [public]
   approval:
     by: human:founder
-    at: 2026-12-22T12:00:00Z
+    at: 2026-12-26T08:28:10Z
 ---
 
 Rule: before closing the year, make adjustments for accruals (expenses incurred but not yet billed) and prepayments (paid but not yet incurred). Only then close the year.
 
-Example: rent paid in December for January is a prepayment at year end, not a December expense.
+Example: at year end, PKR 6,000 of December salary was unpaid. Ledger Desk recorded the unpaid salary as an accrual.
 
-Source: IFRS for SMEs Section 3.16A (accrual basis); IRS Publication 538. Draft: verify against your local standard.
+Source: IFRS for SMEs Section 3.16A (accrual basis); IRS Publication 538.
 
-Note: standard practice under accrual accounting. AI expert, verified against [source] pending founder check.
+Note: standard practice under accrual accounting. AI expert, verified against the source above by the founder.

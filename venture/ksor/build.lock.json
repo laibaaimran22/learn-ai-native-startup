@@ -1,17 +1,17 @@
 {
   "format": 1,
-  "build_id": "sha256:ce8675795ef7a2f4e09053a912aaf20e11dd54b1c9c3ba30adc8f9ab6f8194a0",
+  "build_id": "sha256:20018065a9ff8be373c991845145810930961db74425fc1177a6f645157d84b4",
   "ksor_version": "0.0.67",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": null,
+  "source_commit": "2b9230d709fb109ef6bd1f928d75cc4fc05fa64c",
   "dirty": true,
-  "as_of": "2026-12-22T12:44:53.414Z",
+  "as_of": "2026-12-26T09:10:52.820Z",
   "drafts": "hidden",
-  "instance_sha256": "ff22f33ccae826170d65ea48bd498d1abba1df8f74d4e3302a9ae6c51b6954eb",
+  "instance_sha256": "9520ff8f814be60c685f22ddb65966770bd1c996163eb46bf8bbb4fe63a545a8",
   "policy_sha256": "0c864fb927b3593837a85e7a6d23dda987e232844c6f295d0a2d5000f4ad2a80",
   "people_sha256": "01755a5e3cf0b00cd93a6844a765547fff8c5e22e378098193e13044a9bb4721",
   "ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -27,7 +27,7 @@
   "documents": [
     {
       "path": "rules/01-revenue-recognition.md",
-      "sha256": "1db4b4c8307d1db5c02c12b67bc5babb073d0d692d6a074ac92ccc6416f1acc8",
+      "sha256": "2e30bf0fcd4e14eda0efeea8eee6aee8e281adc8253fcb7fe6040a5a5dfc4858",
       "status": "stable",
       "audience": [
         "public"
@@ -38,7 +38,7 @@
     },
     {
       "path": "rules/02-personal-withdrawal.md",
-      "sha256": "d46925cc727fa343b7a7cddff0b8a2da5083f31d526d7e09a0ae78c1748f840a",
+      "sha256": "f422dca94ab2664654f2b4711ed95539a7cf487c12c16c5148ab5e452c4f29b4",
       "status": "stable",
       "audience": [
         "public"
@@ -49,7 +49,7 @@
     },
     {
       "path": "rules/03-internal-transfer.md",
-      "sha256": "e82046ffd14ecb138dc80f6a765214ce4ebce4c5a76bec759f3ea543d745aec2",
+      "sha256": "62be990ec1e685a37c5248d5ea8ed294e51467ecf4cd20352a174dd810079509",
       "status": "stable",
       "audience": [
         "public"
@@ -60,7 +60,7 @@
     },
     {
       "path": "rules/04-receipt-required.md",
-      "sha256": "5df48ba85be095705617814b6e8346fbb29b74a80830df7d1feb4a878a68eb44",
+      "sha256": "bb95a42b6182e08a1ee55c9af5d25dd7a2bde491e9aa4f52dbc828fc4f7e057b",
       "status": "stable",
       "audience": [
         "public"
@@ -71,7 +71,7 @@
     },
     {
       "path": "rules/05-rent-period.md",
-      "sha256": "4c575cdbbc2e5987eddfa34e3bbc73cd02ed700e03b547be5941aab8f9270952",
+      "sha256": "626c18b8a99cdeded68a04b0fc6fa5896af2bbd4f3ee719f214ac820707b8ab0",
       "status": "stable",
       "audience": [
         "public"
@@ -82,7 +82,7 @@
     },
     {
       "path": "rules/06-utilities-consumed.md",
-      "sha256": "58785d5702da375086e268de83ffac561ab44127c394c6020a813c0e0ea268a4",
+      "sha256": "83c0d0ea435b24cb74ebc71641a8fc6ece6a83b33f68e8501b321edd63f7833a",
       "status": "stable",
       "audience": [
         "public"
@@ -93,7 +93,7 @@
     },
     {
       "path": "rules/07-bank-charges.md",
-      "sha256": "8a606954775102b87ff0b65aeaf1bfc696175a5450b5bc814a2a164724ab5702",
+      "sha256": "ab57bd11613a6a485ecec4c0673f8f0dad9a29ae6a1f56b8f5cfb7268c75c525",
       "status": "stable",
       "audience": [
         "public"
@@ -104,7 +104,7 @@
     },
     {
       "path": "rules/08-repairs-vs-improvements.md",
-      "sha256": "047212a301589388607864e2b086fd75f92f8d529ceee72cc1150360ec4db5d4",
+      "sha256": "f7dfcc003863f3e5d2ec51e786e12e19de0f6c1229549ebb3608c54dca75af93",
       "status": "stable",
       "audience": [
         "public"
@@ -115,7 +115,7 @@
     },
     {
       "path": "rules/09-cogs-when-sold.md",
-      "sha256": "1d1b2dec6c2cf785c2eb68d7133ebf728e570255190c64983f160ec46aec1700",
+      "sha256": "18692bea9871f2fe332eb840be62d4ee1501cb65dc8b24cbd2b891ad2e7b50f9",
       "status": "stable",
       "audience": [
         "public"
@@ -126,7 +126,7 @@
     },
     {
       "path": "rules/10-month-close-signoff.md",
-      "sha256": "d0a4d09745bcd4098b0d831c64041a8f4d6bb1d2ec0eee17c99d9435dcaa7b14",
+      "sha256": "77b9a7fd5f37ed74f730a66909261f0c50801c0f6bcff33085d0de18f489c3b4",
       "status": "stable",
       "audience": [
         "public"
@@ -137,7 +137,7 @@
     },
     {
       "path": "rules/11-sales-when-made.md",
-      "sha256": "6c2a093f77fc940870feb14d28456b7abfdbaa050e777fab57a08ca4f2118e4c",
+      "sha256": "e9115ec49837ce8dbdda8b313b6998425547165dc0495add1d28f5c8634e6ca5",
       "status": "stable",
       "audience": [
         "public"
@@ -148,7 +148,7 @@
     },
     {
       "path": "rules/12-cash-vs-credit-sales.md",
-      "sha256": "79173854e13706ec204d3b497d9ce24a6c5b888faf9fb757f0c5e66e8282e0ec",
+      "sha256": "2c5f129518569b044d67437bb6c376f62840cf87c579fb74f2535c271c79013a",
       "status": "stable",
       "audience": [
         "public"
@@ -159,7 +159,7 @@
     },
     {
       "path": "rules/13-keep-receipts.md",
-      "sha256": "81d904cd24dbfb08ad7ae1a2901d75c2b2446223a4c67b59f8c457738ff68801",
+      "sha256": "beb8dafa552bde6012af93a9c2550c3206e9e8e9df498ab74d8748bbd45e42c8",
       "status": "stable",
       "audience": [
         "public"
@@ -170,7 +170,7 @@
     },
     {
       "path": "rules/14-owner-signoff-before-close.md",
-      "sha256": "b08c0222bf87a3c6756456fab3edfff9720d1c75c634ff359df2b41bce9115fc",
+      "sha256": "f08343f5c6ec5ec8acb937f25aa9f6bda730955d73e019203f4458ca864085dd",
       "status": "stable",
       "audience": [
         "public"
@@ -181,7 +181,7 @@
     },
     {
       "path": "rules/15-flag-unclear.md",
-      "sha256": "2974537d097ee0f4cf6d4b9367aa6f931870162f6c7c1adda95c116319cdfefe",
+      "sha256": "328d814b1adb27e6881a00a239a37b37f3e680f252ed382b45b3b5a68f1f1434",
       "status": "stable",
       "audience": [
         "public"
@@ -192,7 +192,7 @@
     },
     {
       "path": "rules/16-owner-drawings-separate.md",
-      "sha256": "6322482dd3d8fd9114deb1322d825f35c5cf4f1479298e33b0b35d98e5f7817f",
+      "sha256": "1b67e59c4f85af938bb52a5069d4e1a5dd8cd312b7550d75c0bd8eb1abd6382b",
       "status": "stable",
       "audience": [
         "public"
@@ -203,7 +203,7 @@
     },
     {
       "path": "rules/17-loan-split.md",
-      "sha256": "cb408dd9f9456a182d0ec19f47ee73fe34d4c1c0abb41cae7eacf409c5742de6",
+      "sha256": "e38967dd88af7c74e91fe14cb142229e51515602307d136bbabb437b11d353a2",
       "status": "stable",
       "audience": [
         "public"
@@ -214,7 +214,7 @@
     },
     {
       "path": "rules/18-depreciation-monthly.md",
-      "sha256": "53cfc517dfc5b5f99ca3e8a0a986d1a0190228ad0f147fa175243dc947f8156d",
+      "sha256": "0444e3dd9bfe48155f7a008e13698c8d9f2522d2bd80547f5705f3011ecdf6ed",
       "status": "stable",
       "audience": [
         "public"
@@ -225,7 +225,7 @@
     },
     {
       "path": "rules/19-bad-debts.md",
-      "sha256": "7fc81e04f31f7e7b4784a259caa9e84b0ba22c04c4cb9736918aa82d33b3160a",
+      "sha256": "08b9cfca9b895e0cd301690b96399243f0321cdb14a31d35e3cfaea413650502",
       "status": "stable",
       "audience": [
         "public"
@@ -236,7 +236,7 @@
     },
     {
       "path": "rules/20-year-end-adjustments.md",
-      "sha256": "c300bb9ad6110e3678b06b66c46f523bbe3c90bd855c154c605d26c3d9b4e860",
+      "sha256": "3ccf984884dcabc484ed048ec0a9b1fd200abe612a2f40f677ababedd3becbba",
       "status": "stable",
       "audience": [
         "public"
@@ -255,13 +255,13 @@
     },
     {
       "path": "rules/index.md",
-      "sha256": "396cd58e7308d5129df523c9aa21bc43228e1f6e47a7f89ddb11e6bc2576c5c1"
+      "sha256": "969c5de61df786e2062b66fde155d816ab7ae562b49ac28eb63ac46c6dacfe09"
     }
   ],
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "d37b068548db9d30811a93d36c77a01e9e443c6a96f0d1c8ab2d72d908a1bd4f",
+      "sha256": "0e05bf3fde03d0e50995ea8b10598a1f1a57cdc3e96cb853f0f492837a2dd9c3",
       "files": 22
     }
   ]

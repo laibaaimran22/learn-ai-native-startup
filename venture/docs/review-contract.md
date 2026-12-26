@@ -6,7 +6,7 @@ Ledger Desk: bookkeeping and monthly close for independent retailers with one to
 
 For each piece of the worker's output, the reviewer checks:
 
-1. **Category (CODE):** the code matches the chart of accounts in `src/tools.ts`. Pass or fail.
+1. **Category (CODE):** the code matches the chart of accounts agreed for the customer. Pass or fail.
 2. **Reason (REASON):** the reason is sound, weak or wrong. Only sound passes.
 3. **Evidence:** every posted entry has a receipt or invoice.
 4. **Month close:** income and expenses are matched, no open items, owner signs off.
@@ -27,5 +27,5 @@ If any check fails, the worker's output is not sent to the customer. The failure
 
 ## Signatures
 
-- Version 1 signed by: founder (solo, no expert yet), date: 2026-12-22.
-- Before a customer relies on the worker's output, this must be signed by: a committed expert (accountant or bookkeeper), a paid review by a qualified professional, or the customer's own professional at the first pilot.
+- Version 1 signed by: founder (solo, no expert yet), date: 2026-12-26. Re-signed after the chart and signer route correction.
+- Before a customer relies on the worker's output, this must be signed by the customer's own professional at the first pilot. If the customer has no professional, a paid review by a qualified professional signs. If a committed expert joins before the first pilot, that expert signs.

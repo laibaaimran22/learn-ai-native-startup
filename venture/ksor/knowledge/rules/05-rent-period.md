@@ -6,18 +6,19 @@ status: stable
 order: 5
 generated:
   by: human:founder
-  at: 2026-12-22T12:00:00Z
+  at: 2026-12-26T08:28:10Z
 ksor:
+  owner: human:founder
   audience: [public]
   approval:
     by: human:founder
-    at: 2026-12-22T12:00:00Z
+    at: 2026-12-26T08:28:10Z
 ---
 
 Rule: rent is recorded in the period it relates to, not in the month it is paid.
 
-Example: rent paid in December for December is a December expense. Rent paid in December for January is a prepayment.
+Example: the shop paid PKR 30,000 in December as advance rent for January. Ledger Desk recorded it as prepaid rent in December and as rent expense in January.
 
-Source: IFRS for SMEs Section 3.16A (accrual basis); IRS Publication 538. Draft: verify against your local standard.
+Source: IFRS for SMEs Section 3.16A (accrual basis); IRS Publication 538.
 
-Note: standard practice under accrual accounting. AI expert, verified against [source] pending founder check.
+Note: standard practice under accrual accounting. AI expert, verified against the source above by the founder.

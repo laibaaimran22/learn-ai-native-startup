@@ -6,18 +6,19 @@ status: stable
 order: 14
 generated:
   by: human:founder
-  at: 2026-12-22T12:00:00Z
+  at: 2026-12-26T08:28:10Z
 ksor:
+  owner: human:founder
   audience: [public]
   approval:
     by: human:founder
-    at: 2026-12-22T12:00:00Z
+    at: 2026-12-26T08:28:10Z
 ---
 
 Rule: no month is closed until the owner has reviewed the summary and signed off. The worker prepares; the owner approves.
 
-Example: the worker sends the March summary; the owner checks and approves before close.
+Example: at the end of June, one bank payment was unclear. The owner clarified it and signed off before Ledger Desk closed the month.
 
 Source: HMRC GOV.UK business records guidance (records must be accurate and up to date); professional bookkeeping practice for month-end close and owner sign-off.
 
-Note: practice varies by firm. AI expert, verified against [source] pending founder check.
+Note: practice varies by firm. AI expert, verified against the source above by the founder.
