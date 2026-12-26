@@ -6,7 +6,7 @@
 
 "Hi, I'm [name], I'm building a tool to help clothing-shop owners with their books. I'm not selling anything. I'd like to learn how you handle your books today. Could I grab 20 minutes with you? I'll come to you."
 
-**Follow-up:** If they say "maybe later", follow up once after one week. If no reply, move on.
+**Follow-up:** If they say "maybe later", follow up twice: once after one week, then once more after two weeks. If still no reply, move on.
 
 ## Channel 2: Facebook / WhatsApp groups for clothing-shop owners in Karachi
 

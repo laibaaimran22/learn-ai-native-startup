@@ -26,8 +26,8 @@
 
 ## Step 11 decisions (2026-12-22)
 
-- Target profile priority. Options: reach all shop owners at once vs start with PCMA clothing-shop members in Karachi. Who decided: me. Why: trade group members are easiest to reach, trust each other, and a referral from one opens the next. Evidence: `venture/docs/discovery/target-profile.md`. What would change it: finding a faster route to twenty owners outside PCMA.
-- Interview guide audit. Options: keep original questions vs accept all rewrites. Who decided: me. Why: all ten rewrites made questions more past-focused and less leading. Evidence: `venture/docs/discovery/interview-guide.md`. What would change it: pilot interviews showing a rewrite confuses people.
+- Target profile priority. Options: reach all shop owners at once vs start with PCMA clothing-shop members in Karachi. Who decided: me, before AI. Why: trade group members are easiest to reach, trust each other, and a referral from one opens the next. Evidence: `venture/docs/discovery/target-profile.md`. What would change it: finding a faster route to twenty owners outside PCMA.
+- Interview guide audit. Options: keep original questions vs accept all rewrites. Who decided: me, before AI. Why: all ten rewrites made questions more past-focused and less leading. Evidence: `venture/docs/discovery/interview-guide.md`. What would change it: pilot interviews showing a rewrite confuses people.
 
 ## Step 10 decisions (2026-12-22)
 
