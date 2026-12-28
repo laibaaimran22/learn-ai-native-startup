@@ -14,7 +14,7 @@ The owner opens it on a phone, sees this month's cash position and three unclear
 
 ## Data
 
-All data is synthetic (made up). Shop name "Raza Clothing", amounts and dates are invented. No real person's data is used or stored. Nothing is saved; refreshing resets it.
+All data is synthetic (made up). Shop name "Raza Clothing", amounts (in PKR, like the Karachi shops in the target profile) and dates are invented. No real person's data is used or stored. Nothing is saved; refreshing resets it.
 
 ## What it deliberately does not do
 

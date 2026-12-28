@@ -1,5 +1,9 @@
 # Decision log
 
+## Step 14 update (2026-12-28)
+
+- Question screen change after the five sessions. Options: keep the screen as tested vs make each unclear transaction explain itself in plain words in the owner's language (Urdu), and say why these three are shown vs add sign-in and real data as P5 asked. Who decided: me, before AI (I decided from the five sessions; the AI then summarised the notes and put the pattern in front of me). Why: all five people answered all three questions and closed the month without help, so the one-tap interaction stays. But four of five (P1, P2, P3, P5) showed confusion about the screen's words and numbers, and P3 asked why only these three transactions appear. Sign-in and real data are MVP work. Evidence: `venture/evidence/prototype-sessions.md`; `venture/docs/solution-concept.md` (version 2). What would change it: a second session round showing two or more owners still cannot say what an amount means, or owners not using the plain-language lines.
+
 ## Step 12 decisions (2026-12-28)
 
 - Interview count. Options: wait for ten interviews vs complete with five target-profile interviews (the floor) and two context interviews, and write the reason. Who decided: me. Why: the relative who arranged earlier contacts could not arrange more interviews; five target-profile people (clothing-shop owners INT-01, INT-02, INT-05, INT-06, INT-07) and two context people (a kiryana store owner and an ACCA student friend) were available. Evidence: `venture/evidence/interviews/INT-01.md` to `INT-07.md`; `venture/docs/problem.md` (Step 12 results); `step-12-talk-to-real-people/NOTES.md`. What would change it: five more clothing-shop owner interviews to reach ten, which would allow synthesis-2.
@@ -18,8 +22,8 @@
 
 ## Step 14 decisions (2026-12-22)
 
-- Core interaction. Options: show the full month's report vs show only the cash position and three unclear transactions vs show a chat that asks questions. Who decided: me, with the AI as co-founder. Why: the cash position answers "no way to see this month's cash position before the month ends" and the three questions are the one exchange the solution depends on; a full report is MVP work. Evidence: `venture/docs/solution-concept.md`. What would change it: five sessions showing owners need something else first.
-- Prop form. Options: a single web page vs a Claude artifact vs a script on sample files. Who decided: me, with the AI as co-founder. Why: a single page runs on a phone with no install and is easiest to hand to an owner in a session. Evidence: `venture/prototype/README.md`. What would change it: sessions showing owners prefer a different form.
+- Core interaction. Options: show the full month's report vs show only the cash position and three unclear transactions vs show a chat that asks questions. Who decided: me, before AI. Why: the cash position answers "no way to see this month's cash position before the month ends" and the three questions are the one exchange the solution depends on; a full report is MVP work. Evidence: `venture/docs/solution-concept.md`. What would change it: five sessions showing owners need something else first.
+- Prop form. Options: a single web page vs a Claude artifact vs a script on sample files. Who decided: me, before AI. Why: a single page runs on a phone with no install and is easiest to hand to an owner in a session. Evidence: `venture/prototype/README.md`. What would change it: sessions showing owners prefer a different form.
 
 ## Step 13 decisions (2026-12-22, revised 2026-12-28)
 
