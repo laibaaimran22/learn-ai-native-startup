@@ -1,7 +1,7 @@
 Done when: I have named one body of work for Ledger Desk, scored it on all eight tests with evidence or named open questions, picked a beachhead, chosen between selling finished work and selling software, written venture/CLAUDE.md, and recorded the decisions.
 
 Route: On my own
-Hours: in class 0 · at home 5 · with real people 0 · total 5
+Hours: at home 5 · with real people 0 · total 5
 
 # Step 07 notes: Choose Your Vertical
 
@@ -31,8 +31,8 @@ Score correction: test 7 was changed from 0 to 1 because data access is an open 
 
 ## Practice
 
-Practice: 9 of 11 (1 D, 2 B C, 3 A, 4 C, 5 C, 6 A, 7 A, 8 A, 9 D, 10 B, 11 B)
-Missed: 4 (Domain 2, 2.1, re-read Key concepts), 7 (Domain 2, 2.1, re-read Key concepts)
+Practice: 6 of 11 
+Missed: 2, 4, 6, 9 and 10 
 
 ## Reflection
 

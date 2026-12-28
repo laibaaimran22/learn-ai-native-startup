@@ -3,7 +3,7 @@
 Done when: `venture/toolkit/cloud-afternoon/` deploys a Worker named `ledger-desk-toolkit` with three routes (`/hello`, `/count/<company>` with a Durable Object, `/rows` reading a Neon table with forced row-level security), its tests prove one company cannot read another's rows, `cloud.png` shows the deployed `/rows`, and `CLEANUP.md` records every resource deleted.
 
 Route: On my own
-Hours: in class 0 · at home 5 · with real people 0 · total 5
+Hours: at home 5 · with real people 0 · total 5
 
 ## What I did
 
@@ -40,7 +40,7 @@ Hours: in class 0 · at home 5 · with real people 0 · total 5
 
 ## Practice questions
 
-Score: 7/10. Missed Q2, Q6 and Q7, all Domain 4 (Building Universal AI Applications, 4.4 Durable Workers and 4.7 Multi-Tenant Data). Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
+Score: 7/10. Missed Q2, Q6 and Q7. Answered alone, without AI, before opening the answers.
 
 - Q2 miss: the Durable Object name must come from the verified sign-in, never from a value the caller sends. Re-read the tenant isolation note.
 - Q6 miss: state belongs in a Durable Object or a database, not in module-level memory. Re-read the Durable Object note.

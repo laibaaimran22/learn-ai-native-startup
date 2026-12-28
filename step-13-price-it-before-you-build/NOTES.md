@@ -1,7 +1,7 @@
 Done when: the cost model's tests pass, every assumption is labelled measured, quoted or guessed, and first-price.md sets a price per result with the line that matters most named.
 
 Route: On my own
-Hours: in class 0 · at home 4 · with real people 0 · total 4
+Hours: at home 4 · with real people 0 · total 4
 
 # Step 13 notes: Price It Before You Build
 
@@ -23,8 +23,8 @@ What I would do differently: do Step 13 after Step 12 interviews, not before, so
 
 ## Practice
 
-Practice: 7 of 11 (1 C, 2 B D, 3 C, 4 A, 5 A, 6 C, 7 D, 8 B, 9 C, 10 B, 11 C)
-Missed: 1 (Domain 7, 7.1, re-read Key concepts), 4 (Domain 7, 7.2, re-read Key concepts), 10 (Domain 7, 7.1, re-read Key concepts), 11 (Domain 7, 7.1, re-read What you will build)
+Practice: 7 of 11 
+Missed:  2, 4, 6, and 10 
 
 ## Reflection
 

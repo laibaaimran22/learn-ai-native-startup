@@ -3,7 +3,7 @@
 Done when: `venture/skills/` has a founder skill (`interview-debrief`) and an expert skill (`business-or-personal`), each with `SKILL.md` and `TESTS.md`; both skill folders are also copied to `.claude/skills/` and `.agents/skills/`; and the expert skill's rules are approved.
 
 Route: On my own
-Hours: in class 0 · at home 4 · with real people 0 · total 4
+Hours: at home 4 · with real people 0 · total 4
 
 ## What I did
 
@@ -30,13 +30,7 @@ Stopped at 9/10.
 
 ## Practice questions
 
-Score: 8/11. Missed Q4, Q10 and Q11, all Domain 4 (Building Universal AI Applications, 4.2 How AI Workers, Skills and MCP Work). Re-read the Key concepts and What you will build sections.
-
-Answers given: 1d, 2b, 3c, 4b,d, 5c, 6d, 7a, 8c, 9d, 10a, 11a.
-
-- Q4 partial: got B right but missed A (a check that must always run belongs in a hook or automated check, not a skill; live data comes through a connector/tool, not a skill). Re-read the "Which piece, when" section.
-- Q10 miss: skills turn an expert's judgment into versioned files that every agent follows, so the know-how stays when a person leaves. Re-read the Key concepts section.
-- Q11 miss: the look-alike request catches a description so broad that the skill loads for work it wasn't written for. Re-read What you will build.
+Score: 7/11. Missed Q1, Q3, Q9 and Q10 
 
 ## Reflection
 

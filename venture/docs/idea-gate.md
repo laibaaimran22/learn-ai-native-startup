@@ -10,7 +10,7 @@ Evidence limit: the interviews and prototype sessions are anonymized founder not
 
 ### Gate 1: The problem is real and specific
 
-**Mark: Partly passed (bookkeeping time and falling behind only).** The full problem in `problem.md` version 4 (cash shortfall spotted late, overdraft fee) is not established by these notes.
+**Mark: Partly passed.** The pass covers bookkeeping time and falling behind only; the 6+ hours bar (6 of 10) failed, the 4 of 10 falling-behind bar is not confirmed, and the overdraft cost was never asked. The full problem in `problem.md` version 4 (cash shortfall spotted late, overdraft fee) is not established by these notes.
 
 Evidence for:
 - Target-profile owners spend time on their books every month: three report 2-3 hours (INT-01, INT-02, INT-06), one reports 6+ hours (INT-05), one did not remember the hours (INT-07). That is 3 of 5 at 2-3 hours, 1 of 5 at 6+ hours, 1 of 5 unknown. Source: `../evidence/interviews/INT-01.md`, `INT-02.md`, `INT-05.md`, `INT-06.md`, `INT-07.md`; `../evidence/interviews/synthesis-1.md`.
@@ -87,7 +87,7 @@ Evidence against:
 
 | Exit question | Answer from the gates |
 | --- | --- |
-| Is the problem real and specific? | Partly. Three of five report 2-3 hours, one reports 6+, one did not remember; three of five fall behind (below the 4-of-10 bar, not confirmed). The 6+ hours bar is not met and the overdraft cost was not asked. (Gate 1) |
+| Is the problem real and specific? | Partly passed. Time and falling behind are supported (3 of 5 at 2-3 hours; 3 of 5 fall behind), but the 4-of-10 falling-behind bar is not confirmed and the 6-of-10 hours bar failed; the overdraft cost was never asked. (Gate 1) |
 | Does the solution fit the problem found, not the one assumed? | Partly. The one interaction was used by all five people, and it changed from watching. The prop tested closing the month, not the cash-position claim, and the screen needed clearer words. (Gate 2) |
 | Is there enough evidence to justify building? | Not passed. Five people gave time and P5 showed the owner; no commitment was obtained (no pilot offered, no letter, payment or referral). (Gate 3) |
 | Could the first price leave a margin? | Partly passed (scenario only). +$3.94 a job on paper at $9, with the review time, price and delivery costs still guessed or omitted and a thin margin. (Gate 4) |

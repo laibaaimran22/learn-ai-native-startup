@@ -2,7 +2,7 @@ Done when: the tiny worker passes the category check on all 15 main cases on two
 
 Defence video: https://youtu.be/ejhNj0K4dfw
 Route: On my own
-Hours: in class 0 · at home 6 · with real people 0 · total 6
+Hours: at home 6 · with real people 0 · total 6
 
 # Step 06 notes: Measure an AI Worker
 
@@ -97,7 +97,7 @@ What I would do differently: record Defence 1 before the last Gilsdorf round, no
 
 ## Practice
 
-Score: 8/10. Missed Q8 and Q10, both Domain 1 (The AI-Native Founder's Toolkit, 1.3 Measuring and Costing an AI Worker). Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
+Score: 8/10. Missed Q8 and Q10. Answered alone, without AI, before opening the answers.
 
 - Q8 miss: fix the golden set and its right answers first, then run both models, record tokens and cost, then compare quality and cost together. Re-read the Key concepts section.
 - Q10 miss: check everything code can check first, and send only the remaining cases to the judge. Re-read the Key concepts section.

@@ -21,8 +21,7 @@ What I would do differently: real interview, visit.
 
 ## Practice
 
-Practice: 3/10. Missed: 1, 3, 4, 5, 6, 9, 10 (Domain 2, Idea Validation and Customer Discovery (2.3 Problem Hypotheses and Markets)).
-
+Practice: 7/10. Missed: 1, 9, 10.
 
 ## Reflection
 

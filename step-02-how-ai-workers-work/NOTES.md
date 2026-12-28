@@ -3,7 +3,7 @@
 Done when: `venture/toolkit/tiny-worker/` runs one tool in a loop with a five-turn cap and a five-cent cap, writes a trace of every call, and its four tests pass with no key.
 
 Route: On my own
-Hours: in class 0 · at home 4 · with real people 0 · total 4
+Hours: at home 4 · with real people 0 · total 4
 
 ## What I did
 
@@ -47,7 +47,7 @@ Stopped at 9/10.
 
 ## Practice questions
 
-Score: 9/11. Missed: Q3, Q4 — both Domain 4 (4.2 How AI Workers, Skills and MCP Work). Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
+Score: 9/11. Missed: Q3, Q4. Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
 
 ## What I would do differently
 

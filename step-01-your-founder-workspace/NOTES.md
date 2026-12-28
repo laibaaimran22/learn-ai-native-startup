@@ -3,7 +3,7 @@
 Done when: my venture/ folder exists with CLAUDE.md, AGENTS.md, docs/decision-log.md, evidence/, and founder-bio.md; I have read a diff and committed it myself; Claude has no permission to commit or push.
 
 Route: On my own
-Hours: in class 3 · at home 0 · with real people 0 · total 3
+Hours: at home 0 · with real people 0 · total 3
 
 ## What I did
 
@@ -33,7 +33,7 @@ Hours: in class 3 · at home 0 · with real people 0 · total 3
 
 ## Practice questions
 
-Score: 8/11. Missed: Q1, Q3, Q7 — all Domain 1 (1.1 Working with an AI Teammate Under Human Control). Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
+Score: 8/11. Missed: Q1, Q3, Q7 .  Re-read the Key concepts section. Answered alone, without AI, before opening the answers.
 
 ## Reflection
 

@@ -1,7 +1,7 @@
 Done when: I have mapped competitors in four tiers, sized the market bottom-up, and written my verdict on the road to scale.
 
 Route: AI as co-founder
-Hours: in class 0 · at home 5-6 · with real people 0 · total 5-6
+Hours: at home 5-6 · with real people 0 · total 5-6
 
 # Step 10 notes: Market and Competitors
 

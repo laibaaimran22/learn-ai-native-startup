@@ -1,7 +1,7 @@
 Done when: I have a target profile, a hand-written and audited interview guide, outreach drafts, a consent script, and an anonymized tracker, all in venture/docs/discovery/ and venture/evidence/.
 
 Route: On my own
-Hours: in class 4 · at home 1 · with real people 0 · total 5
+Hours: at home 1 · with real people 0 · total 5
 
 # Step 11 notes: Plan Customer Discovery
 

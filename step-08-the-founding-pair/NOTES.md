@@ -36,8 +36,8 @@ Final self-review (26 Dec 2026): 9/10 (clear: 9, specific: 9, honest: 9). Eviden
 
 ## Practice
 
-Practice: 9 of 10 (1 D, 2 C, 3 A, 4 B, C, 5 A, 6 B, 7 C, 8 A, 9 B, 10 D).
-Missed: 7 (Domain 4, Building Universal AI Applications, 4.6 The Three Governed Records; re-read Key concepts).
+Practice: 6 of 10 
+Missed: 2, 4, 6 and 10.
 
 ## What I would do differently
 

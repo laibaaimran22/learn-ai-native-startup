@@ -1,7 +1,9 @@
 Done when: I have at least ten real, anonymized interviews with same-day debriefs, two syntheses with evidence for and against, and an updated problem statement based on what people said.
 
+Status: floor route — 7 of 10 interviews, 1 of 2 syntheses. Reason in "What I did" below.
+
 Route: On my own
-Hours: in class 2 · at home 3 · with real people 10 · total 15
+Hours: at home 3 · with real people 10 · total 13
 
 # Step 12 notes: Talk to Real People
 

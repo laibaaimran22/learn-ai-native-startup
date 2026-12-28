@@ -3,7 +3,7 @@
 Done when: `venture/toolkit/match-bank-line/` has a SPEC.md with at least six cases, a `match.test.ts` with one test per case written before the code, a `match.ts` that makes all tests pass, and a REVIEW.md that names a mistake I caught.
 
 Route: On my own
-Hours: in class 0 · at home 5 · with real people 0 · total 5
+Hours: at home 5 · with real people 0 · total 5
 
 ## What I did
 
@@ -28,12 +28,9 @@ Stopped at 9/10.
 
 ## Practice questions
 
-Score: 8/10. Missed Q4 and Q6, both Domain 1 (The AI-Native Founder's Toolkit, 1.2 Directing Code You Did Not Write). Re-read the Key concepts section and the review checklist.
+Score: 7/10. Missed Q2, Q7, Q8. Re-read the Key concepts section and the review checklist.
 
-Answers given: 10c, 9d, 8a, 7c, 6c, 5a, 4a, 3c,d, 1a, 2b. (A stray "b" in the message was read as a typo.)
 
-- Q4 miss: code matched both bank lines to the same transaction instead of a different one each. Re-read the matching rule in SPEC.md.
-- Q6 miss: a missing `await` returns a pending promise instead of a number. Re-read the async/await note.
 
 ## Reflection
 

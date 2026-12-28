@@ -2,7 +2,7 @@ Done when: `venture/docs/idea-gate.md` marks the four gates with linked evidence
 
 Defence video: https://youtu.be/i_g4K4cGxnI
 Route: On my own
-Hours: in class ___ · at home ___ · with real people 0 · total 4
+Hours: at home ___ · with real people 0 · total 4
 
 # Step 15 notes: The Idea Gate
 
@@ -47,7 +47,7 @@ No protected evidence files were changed. The review is also recorded in `ventur
 ## Practice
 
 Practice: 8 of 11
-Missed: Q7, Q8 and Q11, all in Domain 2, Idea Validation and Customer Discovery (2.5 Gate Decisions from Evidence). Q7: gate 2 asks for evidence that the solution fits the problem found (B and D), not a wish for invoices (C) or a pilot sign-up (A), which belongs to gate 3. Q8: the margin is $3 and review costs $1 a minute, so more than 15 minutes of review would reverse it (D); a slow job is covered by quicker ones, so (A) is too harsh and (B) hides how thin the margin is. Q11: map the evidence (2), hear the strongest case against (3), decide (1), then record the decision (4), so C.
+Missed: Q7, Q8 and Q11.
 
 ## Reflection
 

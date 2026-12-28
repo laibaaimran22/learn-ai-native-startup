@@ -3,7 +3,7 @@
 Done when: the four founder checks are answered, the toolkit test results are recorded, and NOTES.md ends with a reflection.
 
 Route: On my own
-Hours: in class 0 · at home 1 · with real people 0 · total 1
+Hours: at home 1 · with real people 0 · total 1
 
 ## A. Time for real people
 

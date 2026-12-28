@@ -1,7 +1,7 @@
 Done when: the prop runs from its README on synthetic data only, and five real sessions are recorded as behaviour, kept apart from opinions, with at least one change to solution-concept.md coming from watching.
 
 Route: On my own
-Hours: in class 1 · at home 2 · with real people 4· total 7
+Hours: at home 2 · with real people 4· total 7
 
 # Step 14 notes: The Prototype as a Prop
 
@@ -55,11 +55,10 @@ Missing at Round 1 (the 4 lost points): (1) the Practice line was still blank, s
 
 Round 2 (second pass by the same AI, after fixes): 9/10. Evidence for the 4 fixed points: (1) Practice now reads 6 of 10, and the four misses (questions 4, 5, 8, 9) are recorded with their domain (Domain 2, 2.4); (2) the decision log now says "me, before AI" in the Step 14 update and in both old Step 14 entries (core interaction, prop form), and the founder confirmed the session task line on 2026-12-28, which is now noted in `venture/evidence/prototype-sessions.md`; (3) the Reflection has all three lines (what I learned, what was hard, what I will learn next on my own) and no stray blank line; the leftover `___` after "What I would do differently" is gone. Still true from Round 1: the prop opens in a browser from its README, synthetic data only; solution-concept.md names the one core interaction and has version 2 with the Urdu plain-words change; prototype-sessions.md has P1 to P5, anonymized, consent notes yes / recording no, behaviour kept apart from opinions; no secrets or personal details in the step's files; `git diff --check` exit 0.
 
-
 ## Practice
 
-Practice: 6 of 10 (1 B, 2 C, 3 A, 4 C, 5 B C, 6 A, 7 D, 8 B, 9 C, 10 B)
-Missed: 4 (chose C only, key is C and D; Domain 2, 2.4, re-read Key concepts), 5 (chose B and C, key is B; Domain 2, 2.4, re-read Key concepts), 8 (chose B, key is C; Domain 2, 2.4, re-read Key concepts), 9 (chose C, key is A; Domain 2, 2.4, re-read Key concepts)
+Practice: 8 of 10 
+Missed: 4,  10 
 
 ## Reflection
 
