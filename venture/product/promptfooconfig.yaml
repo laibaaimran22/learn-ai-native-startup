@@ -1,0 +1,56 @@
+description: "Supplies-spend worker economy eval"
+
+providers:
+  - id: groq:openai/gpt-oss-120b
+    label: main
+    config:
+      apiBaseUrl: https://api.groq.com/openai/v1
+  - id: groq:openai/gpt-oss-20b
+    label: economy
+    config:
+      apiBaseUrl: https://api.groq.com/openai/v1
+
+prompts:
+  - "Shop {{shopId}} spent {{spend}} PKR on supplies in {{month}} with {{count}} transactions. Answer only the supplies-spend amount for {{shopId}} in {{month}}."
+
+tests:
+  - vars:
+      shopId: shop-a
+      month: 2026-11
+      spend: 12000
+      count: 4
+    assert:
+      - type: contains
+        value: "12000"
+  - vars:
+      shopId: shop-b
+      month: 2026-11
+      spend: 8000
+      count: 3
+    assert:
+      - type: contains
+        value: "8000"
+  - vars:
+      shopId: shop-c
+      month: 2026-12
+      spend: 15000
+      count: 5
+    assert:
+      - type: contains
+        value: "15000"
+  - vars:
+      shopId: shop-d
+      month: 2026-12
+      spend: 3000
+      count: 1
+    assert:
+      - type: contains
+        value: "3000"
+  - vars:
+      shopId: shop-e
+      month: 2026-10
+      spend: 22000
+      count: 7
+    assert:
+      - type: contains
+        value: "22000"

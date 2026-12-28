@@ -1,0 +1,2 @@
+DATABASE_URL="postgresql://app_user:REPLACE_WITH_PASSWORD@HOST/neondb?sslmode=require"
+GROQ_API_KEY="REPLACE_WITH_GROQ_FREE_KEY"

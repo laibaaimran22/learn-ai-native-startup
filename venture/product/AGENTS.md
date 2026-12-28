@@ -1,0 +1,1 @@
+Read and follow venture/product/CLAUDE.md.
