@@ -5,8 +5,8 @@
 Computes the cost of one job for Ledger Desk: one month of books kept and
 closed for one small shop. A job has four kinds of work: categorizing
 transactions, matching bank lines, chasing exceptions, and preparing the
-month's reports. Returns the total cost of one job, the cost per item by
-kind of work, and the contribution at a given price.
+month's reports. Returns the total cost of one job, the cost per kind of work,
+and the contribution at a given price.
 
 ## Inputs
 
@@ -28,10 +28,13 @@ kind of work, and the contribution at a given price.
   - `reviewerHourlyCost`: hourly cost of the reviewer.
   - `pricePerJob`: price the customer pays per job.
 
+Every input has a label in `model.ts` and in `venture/docs/first-price.md`:
+**measured** (counted or timed), **quoted** (given by an interviewee or a
+published price list), or **guessed**.
+
 ## Rules
 
-1. Categorizing cost = transactions × (categorizeTokensIn + categorizeTokensOut) / 1000 × inputPrice + transactions × categorizeTokensOut / 1000 × outputPrice.
-   Actually: cost = transactions × (categorizeTokensIn / 1000 × inputPrice + categorizeTokensOut / 1000 × outputPrice).
+1. Categorizing cost = transactions × (categorizeTokensIn / 1000 × inputPrice + categorizeTokensOut / 1000 × outputPrice).
 2. Matching is plain code, no model cost.
 3. Exception cost = exceptions × (exceptionTokensIn / 1000 × inputPrice + exceptionTokensOut / 1000 × outputPrice).
 4. Report cost = reports × (reportTokensIn / 1000 × inputPrice + reportTokensOut / 1000 × outputPrice).
@@ -55,3 +58,4 @@ kind of work, and the contribution at a given price.
 4. Changing the model price changes only model-based costs.
 5. Zero transactions gives zero categorizing cost.
 6. Contribution equals price minus total cost.
+7. The typical job in `model.ts` gives the same cost and contribution shown in `venture/docs/first-price.md`.

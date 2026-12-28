@@ -1,29 +1,59 @@
 // Cost model for one job of Ledger Desk: one month of books kept and closed
 // for one small shop. Labels: measured, quoted, guessed.
-// Prices read on 2026-12-22.
+// Full labels and sources are in venture/docs/first-price.md.
 
 export type Prices = {
-  inputPer1k: number; // price per 1,000 input tokens (guessed: free tier, $0)
-  outputPer1k: number; // price per 1,000 output tokens (guessed: free tier, $0)
-  readOn: string; // date prices were read
+  model: string; // model the worker runs on: gemini-3.1-flash-lite (step 6 decision)
+  inputPer1k: number; // quoted: $0.25 per 1M input tokens, Gemini 3.1 Flash-Lite list price
+  outputPer1k: number; // quoted: $1.50 per 1M output tokens, Gemini 3.1 Flash-Lite list price
+  readOn: string; // date the prices were read
 };
 
 export type Job = {
-  transactions: number; // guessed: 200 transactions per month for a small shop
-  categorizeTokensIn: number; // guessed: 50 tokens per transaction
-  categorizeTokensOut: number; // guessed: 20 tokens per transaction
-  matchItems: number; // guessed: 200 bank lines per month
+  transactions: number; // guessed: 200 bank transactions per month for a small shop
+  categorizeTokensIn: number; // measured: step 6 eval, about 650 input tokens per bank-line call
+  categorizeTokensOut: number; // measured: step 6 eval, about 54 output tokens per bank-line call
+  matchItems: number; // guessed: 200 bank lines per month (matched by plain code, no model)
   exceptions: number; // guessed: 10 exceptions per month
-  exceptionTokensIn: number; // guessed: 100 tokens per exception
-  exceptionTokensOut: number; // guessed: 50 tokens per exception
+  exceptionTokensIn: number; // guessed: 500 tokens per exception
+  exceptionTokensOut: number; // guessed: 150 tokens per exception
   reports: number; // guessed: 1 report per month
-  reportTokensIn: number; // guessed: 500 tokens per report
-  reportTokensOut: number; // guessed: 200 tokens per report
+  reportTokensIn: number; // guessed: 1,000 tokens per report
+  reportTokensOut: number; // guessed: 400 tokens per report
   runtimeMinutes: number; // guessed: 5 minutes per job
   runtimeCostPerMinute: number; // guessed: $0.001 per minute
-  reviewMinutes: number; // guessed: 30 minutes per job (no interviews yet)
-  reviewerHourlyCost: number; // guessed: $20 per hour
-  pricePerJob: number; // guessed: $50 per month (no interviews yet)
+  reviewMinutes: number; // guessed: 30 minutes per job (not timed on a real job)
+  reviewerHourlyCost: number; // guessed: $10 per hour
+  pricePerJob: number; // first price per closed month: $9 (PKR 2,500), offered price, not yet accepted
+};
+
+// Prices read on 2026-12-22 from https://aistudio.google.com/docs/pricing
+// (paid tier list). The free tier spent $0 in money; paid rates show what a
+// paying customer would cover.
+export const PRICES: Prices = {
+  model: "gemini-3.1-flash-lite",
+  inputPer1k: 0.00025,
+  outputPer1k: 0.0015,
+  readOn: "2026-12-22",
+};
+
+// One typical job: one month of books for one clothing shop with one outlet.
+export const TYPICAL_JOB: Job = {
+  transactions: 200,
+  categorizeTokensIn: 650,
+  categorizeTokensOut: 54,
+  matchItems: 200,
+  exceptions: 10,
+  exceptionTokensIn: 500,
+  exceptionTokensOut: 150,
+  reports: 1,
+  reportTokensIn: 1000,
+  reportTokensOut: 400,
+  runtimeMinutes: 5,
+  runtimeCostPerMinute: 0.001,
+  reviewMinutes: 30,
+  reviewerHourlyCost: 10,
+  pricePerJob: 9,
 };
 
 export type CostByKind = {

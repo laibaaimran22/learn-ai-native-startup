@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { costModel } from "./model.ts";
+import { costModel, PRICES, TYPICAL_JOB } from "./model.ts";
 import type { Prices, Job } from "./model.ts";
 
-const prices: Prices = { inputPer1k: 1, outputPer1k: 2, readOn: "2026-12-22" };
+const prices: Prices = { model: "test-model", inputPer1k: 1, outputPer1k: 2, readOn: "2026-12-22" };
 
 function job(overrides: Partial<Job> = {}): Job {
   return {
@@ -78,6 +78,19 @@ describe("costModel", () => {
 
   it("contribution equals price minus total cost", () => {
     const result = costModel(prices, job());
-    expect(result.contribution).toBeCloseTo(result.costPerJob * 0 + job().pricePerJob - result.costPerJob, 5);
+    expect(result.contribution).toBeCloseTo(job().pricePerJob - result.costPerJob, 5);
+  });
+
+  it("gives the typical job cost and contribution shown in first-price.md", () => {
+    const result = costModel(PRICES, TYPICAL_JOB);
+    // categorize: 200 * (650/1000*0.00025 + 54/1000*0.0015) = 0.0487
+    // exception: 10 * (500/1000*0.00025 + 150/1000*0.0015) = 0.0035
+    // report: 1 * (1000/1000*0.00025 + 400/1000*0.0015) = 0.00085
+    // runtime: 5 * 0.001 = 0.005
+    // review: 30/60 * 10 = 5
+    // total: 5.05805; contribution: 9 - 5.05805 = 3.94195
+    expect(result.costPerJob).toBeCloseTo(5.05805, 5);
+    expect(result.costByKind.review).toBeCloseTo(5, 5);
+    expect(result.contribution).toBeCloseTo(3.94195, 5);
   });
 });
