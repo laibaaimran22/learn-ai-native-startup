@@ -1,6 +1,6 @@
 # Vertical decision: Ledger Desk
 
-Draft. Finalized at the Idea gate (step 15).
+Final (marked final at the Idea gate, 2026-12-28). Current route decision, held as a working hypothesis pending further evidence. See `idea-gate.md` section 3 for the gate decision: start as a service first, while the product sold stays software.
 
 ## 1. The body of work
 
@@ -56,4 +56,12 @@ PPP four questions for the systems buyers already run (accounting tools, spreads
 3. Fragmentation: high. Buyers use many different systems.
 4. AI applicability: yes. Bookkeeping rules and the chart of accounts can be checked against a rule.
 
-Route chosen (draft, to revisit at each gate): native first for the MVP. Build my own records first, then add QuickBooks and Xero adapters in step 45. Reasons: buyers use many systems, including spreadsheets and email; starting native avoids a vendor review blocking the first pilot. Revisit at each gate.
+Route chosen (final at the Idea gate, 2026-12-28): native first. This is a working route decision based on the five interviews, not a proven market-wide conclusion. Build my own records first, then add QuickBooks and Xero adapters in step 45.
+
+Reasons: buyers use many systems, including spreadsheets and email; starting native avoids a vendor review blocking the first pilot.
+
+Checked at the gate against the recorded interviews: INT-06 records use of an unspecified tool for receipts and transactions; INT-07 records receipts kept in one place and working with a salesman. The combination of paper, Excel, a udhaar notebook, local accounting software or a POS is not established by the requested interview records. No interviewed owner named QuickBooks, Xero or any system with a public API and app store (INT-01 to INT-07). Native first is a working route supported by the lack of a named integration system in these five interviews, not by proven system diversity.
+
+Sample limitations: five target-profile interviews, reached through a convenience group (a relative, nearby shops, referrals, phone calls). The systems owners described are their own; this sample does not establish what most target buyers use.
+
+Revisit trigger (from `decision-log.md`, Step 7): reconsider the route if further evidence shows most target buyers use a system with a stable API, or if buyers prefer an integration-first approach.
