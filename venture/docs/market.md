@@ -108,7 +108,7 @@ Source: https://www.google.com/maps/place?q=place_id:ChIJvVdiK-7t3zgRkb8z1VjcoFU
 
 ### Local bookkeepers
 
-No public complaint page was found for Accountify.pk, KLA Pakistan, or Zartax. Ask about their service in the step 12 interviews.
+No public complaint page was found for Accountify.pk, KLA Pakistan, or Zartax. Step 12 interviews did not ask about their service; ask in the next round of interviews.
 
 ---
 
@@ -118,7 +118,7 @@ No public complaint page was found for Accountify.pk, KLA Pakistan, or Zartax. A
 
 1. **Buyers in the wider clothing vertical:** 56,276 independent clothing stores in Pakistan. PoiData lists 59,128 clothing stores, of which 95.2% are independently operated. Source: https://www.poidata.io/report/clothing-store/pakistan. PoiData is a business directory vendor, not an official census. Use it as a first estimate and check against local lists.
 2. **Wider market check:** Pakistan has 2,779,899 retail shops. Source: Pakistan Bureau of Statistics, Economic Census 2021-22 report, https://www.pbs.gov.pk/wp-content/uploads/2020/07/Economic_Census_Report.pdf. The 59,128 clothing stores are about 2.1% of retail shops. ADB also counts 7.1 million MSMEs, with 45.1% in wholesale and retail. Source: https://www.adb.org/sites/default/files/publication/1193901/asia-smes-monitor-2026.pdf
-3. **What each shop spends today on the problem:** I assume 20% pay a bookkeeper at the local starting price of PKR 20,000/month and 80% pay nothing. That gives an average of PKR 4,000/month, or PKR 48,000/year. At an assumed PKR 280 = USD 1, that is about **$171/year**. Source for the PKR 20,000 benchmark: https://accountify.pk/. This is an estimate; interviews in step 12 must test it.
+3. **What each shop spends today on the problem:** I assume 20% pay a bookkeeper at the local starting price of PKR 20,000/month and 80% pay nothing. That gives an average of PKR 4,000/month, or PKR 48,000/year. At an assumed PKR 280 = USD 1, that is about **$171/year**. Source for the PKR 20,000 benchmark: https://accountify.pk/. This is an estimate; the Step 12 interviews did not ask what shops spend, so it is still untested and must be checked in the next interviews.
 4. **Reachable share (SAM):** 10% of the wider clothing TAM in 3 years, through trade groups and local networks. This is untested.
 5. **Realistic win (SOM):** 100 shops in 3 years, at a software price of $600/year ($50/month). 100 is 1.8% of the SAM.
 

@@ -89,9 +89,11 @@ Round 1 (self-review, 22 Dec 2026): 8/10. Clear: 8, specific: 8, honest: 9. What
 
 Round 2 (after the fixes): 9/10. Clear: 9, specific: 9, honest: 9.5. What I fixed: wrote the expected answers as a draft that I still have to confirm case by case; added the decision-log rows; wrote the NOTES, including the honest limits about the judge; made the rubric say the grade word belongs to the judge, not the worker. Evidence: `eval-report.md` (30/30 and 10/10 pass, 0 errors).
 
-Second AI review: Prompt 1 ran on 22 Dec 2026 in the other tool. Findings saved in `step-06-measure-an-ai-worker/step-check-review.md`: typecheck and tests did not run there because Bun was not installed in that environment (they ran here with Freebuff's Bun: 0 errors, 4/4 pass); the golden-set rail mismatch (resolved by emptying `expected`); the worker-model choice (resolved: `gemini-3.1-flash-lite`); Defence 1 still outstanding; git diff to review before commit. Prompt 2 (submission checklist) was done by me in this session, item by item, in the same file.
+Second AI review: Prompt 1 ran on 22 Dec 2026 in the other tool. Findings saved in `step-06-measure-an-ai-worker/step-check-review.md`: typecheck and tests did not run there because Bun was not installed in that environment (they ran here with Freebuff's Bun: 0 errors, 4/4 pass); the golden-set rail mismatch (first handled on 22 Dec by emptying `expected`, then on 25 Dec I refilled all 20 from the mapping table and kept them); the worker-model choice (resolved: `gemini-3.1-flash-lite`); Defence 1 still outstanding; git diff to review before commit. Prompt 2 (submission checklist) was done by me in this session, item by item, in the same file.
 
 Round 3 (after the second AI review): 9.5/10. Clear: 9.5, specific: 9.5, honest: 10. What I fixed: chose the worker model and recorded it; saved the AI-half review; checked the 20 filled `expected` answers against the mapping table again on 25 Dec 2026 and kept them. What remains for me: record Defence 1, answer the practice questions, review the diff, commit, tag, push.
+
+What I would do differently: record Defence 1 before the last Gilsdorf round, not after; run the second AI review in an environment where Bun is installed so the typecheck and tests run there too; write the golden-set expected answers myself against the chart first, so the AI does not fill them at all.
 
 ## Practice
 

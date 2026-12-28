@@ -10,7 +10,7 @@ Hours: 4
 - Wrote problem.md with four versions of the problem statement, three of them sharpened.
 - Named three riskiest assumptions, each with a test and a kill criterion.
 - Ran the devil's-advocate round and recorded what changed and what did not.
-- Ran 10 anonymized interviews and recorded the results in problem.md.
+- Collected 10 written answers from clothing-trade contacts through a relative on WhatsApp and recorded the counts in problem.md (no per-person notes kept).
 
 ## Dr. Gilsdorf rounds
 

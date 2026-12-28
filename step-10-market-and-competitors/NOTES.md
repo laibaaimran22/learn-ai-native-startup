@@ -24,7 +24,7 @@ Round 1 (self-review, 22 Dec 2026, on the old US numbers): 8/10. Clear: 8, speci
 
 Round 2 (self-review, 26 Dec 2026, after Pakistan resize): 8/10. Clear: 8, specific: 8, honest: 9. What was missing: SAM reach (10%) and spend ($171/year) assumptions still untested; PCMA clothing-retailer count unconfirmed; expansion path into all retail shops assumes the same product and price, which is unproven. Evidence: `venture/docs/market.md` sections 3 and 6.
 
-What I would do differently: confirm the PCMA clothing-retailer membership count and access before relying on the beachhead numbers; test the $171 spend assumption and the 10% reachable share in the step 12 interviews instead of waiting.
+What I would do differently: confirm the PCMA clothing-retailer membership count and access before relying on the beachhead numbers; test the $171 spend assumption and the 10% reachable share in the next round of interviews (the Step 12 interviews did not ask what shops spend).
 
 ## Practice
 

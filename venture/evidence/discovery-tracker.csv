@@ -1,1 +1,8 @@
 interview_id,role,segment,company_size_band,channel,status,date
+INT-01,clothing-shop owner,clothing-shop owner (primary),1 outlet,phone call,done,2026-12 (approx.)
+INT-02,clothing-shop owner,clothing-shop owner (primary),1 outlet,in person,done,2026-12 (approx.)
+INT-03,kiryana store owner,context (not target profile),1 outlet,phone call,done,2026-12 (approx.)
+INT-04,ACCA student,context (not target profile),n/a,phone call,done,2026-12 (approx.)
+INT-05,clothing-shop owner,clothing-shop owner (primary),1 outlet,referral,done,2026-12 (approx.)
+INT-06,clothing-shop owner,clothing-shop owner (primary),1 outlet,in person,done,2026-12 (approx.)
+INT-07,clothing-shop owner,clothing-shop owner (primary),1 outlet,phone call,done,2026-12 (approx.)

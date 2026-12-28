@@ -93,12 +93,26 @@ The problem may not be worth solving. Most small shop owners already have a book
 
 ---
 
-## Interview results (10 anonymized owners)
+## Step 9 results (10 written answers collected through a relative)
+
+These came as written answers to my questions, sent through a relative on WhatsApp. No anonymized notes or debriefs were kept for them.
 
 - Assumption 1 (6+ hours a month): 1 of 10 clearly reported 6+ hours; 3 reported 2-3 hours; 6 were unclear. Result: not enough evidence to pass; follow-up needed on exact hours.
 - Assumption 2 (pay a bookkeeper or fall more than one month behind): 4-5 of 10 either let it slide or fell behind. Result: pass.
 - Assumption 3 (would let an AI tool read bank transactions and receipts): 1 of 10 had shared with a bookkeeper; 0 with a tool or AI. Result: fail.
 
-Note: anonymized interview notes are kept outside the repo.
+## Step 12 results (7 interviews: 5 in target profile, 2 context)
+
+- Target profile (clothing-shop owners, 1 outlet): INT-01, INT-02, INT-05, INT-06, INT-07.
+- Context (not in target profile): INT-03 (kiryana store owner), INT-04 (ACCA student, not a working bookkeeper).
+
+Using the five target-profile interviews only:
+
+- Assumption 1 (6+ hours a month): 1 of 5 clearly reported 6+ hours (INT-05); 3 reported 2-3 hours (INT-01, INT-02, INT-06); 1 did not remember (INT-07). Result: not enough evidence to pass; the five-interview floor is met.
+- Assumption 2 (pay a bookkeeper or fall more than one month behind): 3 of 5 fell more than one month behind (INT-02, INT-05, INT-06); 0 paid a bookkeeper. Result: pass on these 5 (the bar is 4 of 10).
+- Assumption 3 (would let an AI tool read bank transactions and receipts): 1 of 5 had shared with a tool or AI (INT-06); 4 of 5 never shared with a bookkeeper, tool or AI. Result: fail (the bar is 6 of 10).
+- Context only (not counted): INT-03 (kiryana store) reported 2-3 hours and neither paid nor fell behind; INT-04 (ACCA student) reported 2-3 hours and said records check takes longest when receipts are missing.
+
+Note: anonymized notes are in `venture/evidence/interviews/INT-01.md` to `INT-07.md`. Raw notes stay outside the repo.
 
 Handling: Assumption 1 -> change buyer to owners who report 6+ hours and follow up exact hours. Assumption 3 -> keep owners, build trust (local-only option and clear consent steps).
