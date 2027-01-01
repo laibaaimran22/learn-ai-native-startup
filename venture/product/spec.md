@@ -11,9 +11,14 @@ Keeps and closes one month of books for one small shop: transactions in, categor
 
 ## Tools
 
-1. `record_expense(amount, currency, category, description, receiptRef)` — records an expense with a receipt. Side effect: writes to the customer's records through the DSoR door. Idempotency key saved with api.memo() before the write.
+1. `get_supplies_spend(shopId, month)` — read-only, returns total supplies spend and count (from step 16).
 2. `ask_books(question)` — answers a financial question from the books. Read-only. Returns a typed answer computed in code, cited, as-of dated, role-gated.
-3. `get_supplies_spend(shopId, month)` — read-only, returns total supplies spend and count (from step 16).
+3. `list_transactions(month)` — read-only, lists transactions for a shop in a month.
+4. `suggest_category(description, amount)` — read-only, suggests a category from the expert's rules.
+5. `ask_owner(question, txId)` — read-only, asks the owner about an unclear transaction.
+6. `post_entries(entries, idempotencyKey)` — destructive, posts journal entries through the DSoR door. Replay-safe.
+7. `request_approval(reviewer, summary, linkExpiryHours)` — destructive, sends a signed, expiring approval link.
+8. `record_expense(amount, currency, category, description, receiptRef)` — destructive, records an expense from a message with a receipt through the DSoR door.
 
 ## Rules
 

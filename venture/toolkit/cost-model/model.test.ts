@@ -86,11 +86,11 @@ describe("costModel", () => {
     // categorize: 200 * (650/1000*0.00025 + 54/1000*0.0015) = 0.0487
     // exception: 10 * (500/1000*0.00025 + 150/1000*0.0015) = 0.0035
     // report: 1 * (1000/1000*0.00025 + 400/1000*0.0015) = 0.00085
-    // runtime: 5 * 0.001 = 0.005
+    // runtime: 5 * 0 = 0 (free plan; was guessed $0.001/min)
     // review: 30/60 * 10 = 5
-    // total: 5.05805; contribution: 9 - 5.05805 = 3.94195
-    expect(result.costPerJob).toBeCloseTo(5.05805, 5);
+    // total: 5.05305; contribution: 9 - 5.05305 = 3.94695
+    expect(result.costPerJob).toBeCloseTo(5.05305, 5);
     expect(result.costByKind.review).toBeCloseTo(5, 5);
-    expect(result.contribution).toBeCloseTo(3.94195, 5);
+    expect(result.contribution).toBeCloseTo(3.94695, 5);
   });
 });

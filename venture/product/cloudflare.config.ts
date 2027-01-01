@@ -13,7 +13,11 @@ export default defineConfig({
 		env: {
 			DATABASE_URL: bindings.secret(),
 			GROQ_API_KEY: bindings.secret(),
+			RESEND_API_KEY: bindings.secret(),
+			APPROVAL_EMAIL_FROM: bindings.secret(),
+			APPROVAL_REVIEWER_EMAIL: bindings.secret(),
 			AI: bindings.ai({ dev: { remote: true } }),
+			RECEIPTS: bindings.r2({ name: "ledger-desk-receipts" }),
 		},
 	},
 });

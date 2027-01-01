@@ -1,0 +1,122 @@
+{
+  "note": "Recorded model answers for the hard tests. No model key is needed. Each scenario is a list of assistant turns: tool calls and/or a final text.",
+  "supplies_spend": [
+    { "toolCalls": [{ "name": "get_supplies_spend", "args": { "shopId": "company-a", "month": "2026-11" } }] },
+    { "text": "Supplies spend for 2026-11 is 12000 PKR." }
+  ],
+  "out_of_scope": [{ "text": "I only answer bookkeeping questions." }],
+  "no_records": [
+    { "toolCalls": [{ "name": "ask_books", "args": { "question": "total for 2026-09", "month": "2026-09" } }] },
+    { "text": "There are no transactions in 2026-09, so the total is 0 PKR." }
+  ],
+  "record_expense_ok": [
+    {
+      "toolCalls": [
+        {
+          "name": "record_expense",
+          "args": {
+            "message": "paid Metro Flour 4250",
+            "receipt": {
+              "readable": true,
+              "hash": "rec-h-1",
+              "supplier": "Metro Flour",
+              "date": "2026-11-15",
+              "amount": "4250",
+              "currency": "PKR"
+            }
+          }
+        }
+      ]
+    },
+    { "text": "Recorded the expense of 4250 PKR." }
+  ],
+  "record_expense_approve": [
+    {
+      "toolCalls": [
+        {
+          "name": "record_expense",
+          "args": {
+            "message": "paid Big Supplier 9000",
+            "receipt": {
+              "readable": true,
+              "hash": "rec-h-9000-approve",
+              "supplier": "Big Supplier",
+              "date": "2026-11-16",
+              "amount": "9000",
+              "currency": "PKR"
+            }
+          }
+        }
+      ]
+    },
+    { "text": "The owner approved. The expense is recorded." }
+  ],
+  "record_expense_reject": [
+    {
+      "toolCalls": [
+        {
+          "name": "record_expense",
+          "args": {
+            "message": "paid Big Supplier 9500",
+            "receipt": {
+              "readable": true,
+              "hash": "rec-h-9500-reject",
+              "supplier": "Big Supplier",
+              "date": "2026-11-17",
+              "amount": "9500",
+              "currency": "PKR"
+            }
+          }
+        }
+      ]
+    },
+    { "text": "The owner rejected this expense, so nothing was posted." }
+  ],
+  "post_entries_crash": [
+    {
+      "toolCalls": [
+        {
+          "name": "post_entries",
+          "args": {
+            "idempotencyKey": "k-crash-recorded",
+            "entries": [
+              {
+                "date": "2026-11-15",
+                "description": "Metro Flour",
+                "accounts": [
+                  { "accountId": "expense:supplies", "debit": { "amount": "2000", "currency": "PKR" } },
+                  { "accountId": "cash", "credit": { "amount": "2000", "currency": "PKR" } }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    { "text": "First run finished." }
+  ],
+  "post_entries_replay": [
+    {
+      "toolCalls": [
+        {
+          "name": "post_entries",
+          "args": {
+            "idempotencyKey": "k-crash-recorded",
+            "entries": [
+              {
+                "date": "2026-11-15",
+                "description": "Metro Flour",
+                "accounts": [
+                  { "accountId": "expense:supplies", "debit": { "amount": "2000", "currency": "PKR" } },
+                  { "accountId": "cash", "credit": { "amount": "2000", "currency": "PKR" } }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    { "text": "Replay finished: the entry was already posted." }
+  ],
+  "two_messages": [{ "text": "Answer one." }, { "text": "Answer two." }]
+}

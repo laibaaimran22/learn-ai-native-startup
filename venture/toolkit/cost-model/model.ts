@@ -21,7 +21,7 @@ export type Job = {
   reportTokensIn: number; // guessed: 1,000 tokens per report
   reportTokensOut: number; // guessed: 400 tokens per report
   runtimeMinutes: number; // guessed: 5 minutes per job
-  runtimeCostPerMinute: number; // guessed: $0.001 per minute
+  runtimeCostPerMinute: number; // measured: $0.00 per minute on Cloudflare Workers Free plan + Durable Objects free tier (spent $0 in step 18 run); paid plan not priced
   reviewMinutes: number; // guessed: 30 minutes per job (not timed on a real job)
   reviewerHourlyCost: number; // guessed: $10 per hour
   pricePerJob: number; // first price per closed month: $9 (PKR 2,500), offered price, not yet accepted
@@ -50,7 +50,7 @@ export const TYPICAL_JOB: Job = {
   reportTokensIn: 1000,
   reportTokensOut: 400,
   runtimeMinutes: 5,
-  runtimeCostPerMinute: 0.001,
+  runtimeCostPerMinute: 0,
   reviewMinutes: 30,
   reviewerHourlyCost: 10,
   pricePerJob: 9,

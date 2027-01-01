@@ -28,27 +28,27 @@ All inputs are in `venture/toolkit/cost-model/model.ts` (`PRICES`, `TYPICAL_JOB`
 | Matching bank lines | plain code, no model | $0.00 | **measured** (no model call) |
 | Chasing exceptions | 10 × (500 in, 150 out tokens) | $0.0035 | **guessed** |
 | Preparing reports | 1 × (1,000 in, 400 out tokens) | $0.0009 | **guessed** |
-| Runtime | 5 min × $0.001/min | $0.005 | **guessed** |
+| Runtime | 5 min × $0.00/min (Cloudflare Workers Free plan + Durable Objects free tier) | $0.00 | cost **measured** ($0 spent in step 18 run); 5 min duration **guessed** |
 | Review | 30 min × $10/hour | $5.00 | **guessed** (not timed on a real job) |
-| **Total cost per job** | | **$5.06** | |
-| **Contribution I per job at $9** | price − total cost | **$3.94** | |
-| Contribution I for one customer, one month | as above | **$3.94** | |
+| **Total cost per job** | | **$5.05** | |
+| **Contribution I per job at $9** | price − total cost | **$3.95** | |
+| Contribution I for one customer, one month | as above | **$3.95** | |
 
-Model calls and runtime together are $0.058 a month; review is $5.00 of the $5.06 cost (99%). The work ran on the free tier and spent $0 in money; the cost table uses the paid list price for gemini-3.1-flash-lite to show what a paying customer would cover.
+Model calls and runtime together are $0.053 a month; review is $5.00 of the $5.05 cost (99%). The work ran on the free tier and spent $0 in money; the cost table uses the paid list price for gemini-3.1-flash-lite to show what a paying customer would cover. Database work is measured separately in `venture/product/docs/cost-report.md` (91 SQL statements per small-shop job on the Neon free tier, $0).
 
 ## Sensitivity (each assumption halved and doubled)
 
-| Assumption | Halved | Doubled | Contribution at $9 (base $3.94) |
+| Assumption | Halved | Doubled | Contribution at $9 (base $3.95) |
 |---|---|---|---|
-| Review minutes (30) | +$2.50 | −$2.50 | $6.44 / $1.44 |
-| Reviewer hourly cost ($10) | +$2.50 | −$5.00 | $6.44 / −$1.06 |
-| Price per job ($9) | −$4.50 | +$9.00 | −$0.56 / $12.94 |
+| Review minutes (30) | +$2.50 | −$2.50 | $6.45 / $1.45 |
+| Reviewer hourly cost ($10) | +$2.50 | −$5.00 | $6.45 / −$1.05 |
+| Price per job ($9) | −$4.50 | +$9.00 | −$0.55 / $12.95 |
 | Transactions (200) | +$0.024 | −$0.024 | $3.97 / $3.92 |
 | Model price ($0.25 / $1.50 per 1M) | +$0.027 | −$0.027 | $3.97 / $3.91 |
 
 ## The line that matters most
 
-**Review minutes** (with the reviewer's hourly cost, which sets the same $5.00 line). It is 99% of the cost. At $9 a month, a doubled review time cuts contribution to $1.44; a $20/hour reviewer turns it negative (−$1.06). Model price and transaction count barely move it.
+**Review minutes** (with the reviewer's hourly cost, which sets the same $5.00 line). It is 99% of the cost. At $9 a month, a doubled review time cuts contribution to $1.45; a $20/hour reviewer turns it negative (−$1.05). Model price and transaction count barely move it.
 
 **Question to ask in the next interview:** "If the month's books closed themselves, what would you do with the 2-3 hours? What would you pay per month for that?" Also ask how long the owner would spend checking the work, because review time is still a guess.
 
@@ -56,4 +56,5 @@ Model calls and runtime together are $0.058 a month; review is $5.00 of the $5.0
 
 - **Measured:** tokens per bank-line categorization (step 6 eval, about 650 in and 54 out); matching is plain code with no model cost.
 - **Quoted:** hours owners spend today (INT-01, INT-02, INT-06: 2-3 h; INT-05: 6+ h; INT-07: did not remember); INT-01, INT-02 and INT-07 do not pay a bookkeeper; Gemini 3.1 Flash-Lite list price, read 2026-12-22.
-- **Guessed:** transactions per month (200); exceptions (10) and their tokens; reports (1) and their tokens; runtime (5 min at $0.001/min); review time (30 min) and reviewer cost ($10/hour); the owner's time value (PKR 1,000/hour); the price itself ($9).
+- **Measured (step 18):** runtime cost $0 on the free plan ($0 spent); Neon free tier $0, 91 SQL statements per small-shop job; approval waiting $0.
+- **Guessed:** transactions per month (200); exceptions (10) and their tokens; reports (1) and their tokens; runtime duration (5 min, model turns live not measured); review time (30 min) and reviewer cost ($10/hour); the owner's time value (PKR 1,000/hour); the price itself ($9).

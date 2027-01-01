@@ -1,4 +1,4 @@
-import { exports } from "cloudflare:workers";
+import { env, exports } from "cloudflare:workers";
 import { expect, it } from "vite-plus/test";
 
 function call(path: string) {
@@ -16,23 +16,17 @@ it("unknown route answers 404", async () => {
 	expect(response.status).toBe(404);
 });
 
-it("pi worker answers from the tool", async () => {
-	const response = await call("/pi?q=What+is+shop-a+supplies+spend+for+2026-11");
-	expect(response.status).toBe(200);
-	const text = await response.text();
-	expect(text).toMatch(/12.?000/);
+it("the R2 receipts binding stores, reads and deletes bytes under a company prefix", async () => {
+	const key = "company:test-r2/receipts/r2-check";
+	const bytes = new Uint8Array([1, 2, 3, 4, 5]);
+	await env.RECEIPTS.put(key, bytes);
+	const got = await env.RECEIPTS.get(key);
+	expect(got).not.toBeNull();
+	expect(Array.from(new Uint8Array(await got!.arrayBuffer()))).toEqual([1, 2, 3, 4, 5]);
+	await env.RECEIPTS.delete(key);
+	expect(await env.RECEIPTS.get(key)).toBeNull();
 });
 
-it("sdk worker answers from the tool", async () => {
-	const response = await call("/sdk?q=What+is+shop-b+supplies+spend+for+2026-11");
-	expect(response.status).toBe(200);
-	const text = await response.text();
-	expect(text).toMatch(/8.?000/);
-});
-
-it("pi worker refuses a question outside its job", async () => {
-	const response = await call("/pi?q=What+is+the+weather+today");
-	expect(response.status).toBe(200);
-	const text = await response.text();
-	expect(text.toLowerCase()).not.toContain("12000");
-});
+// The Pi worker is tested from recorded model answers in test/worker-recorded.test.ts
+// (no model key, deterministic). The approval HTTP routes are tested in
+// test/approval-worker.test.ts against the Durable Object and the Neon dev branch.

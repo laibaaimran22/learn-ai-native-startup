@@ -3,6 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "predev": "node scripts/load-ksor.mjs",
+    "prebuild": "node scripts/load-ksor.mjs",
+    "ksor": "node scripts/load-ksor.mjs",
     "dev": "cf dev",
     "build": "cf build",
     "deploy": "cf deploy",

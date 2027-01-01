@@ -1,0 +1,672 @@
+{
+  "summary": {
+    "ranAt": "2027-01-01T10:45:40.612Z",
+    "jobs": 50,
+    "shops": 5,
+    "months": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "wallMs": 247494,
+    "neonWrites": 2276,
+    "neonStatements": 4552,
+    "avgWritesPerJob": 45.52,
+    "avgStatementsPerJob": 91.04,
+    "avgJobMs": 4950,
+    "p95JobMs": 8559,
+    "expenses": 132,
+    "expenseOutcomes": {
+      "recorded": 93,
+      "waits_for_approval": 15,
+      "asks_owner": 12,
+      "possible_duplicate": 12
+    },
+    "receiptRule": "04-receipt-required@vbb95a42b6182",
+    "modelTurns": "recorded answers (no network model call)",
+    "readBackTotals": {
+      "madeup-shop-a": 92,
+      "madeup-shop-b": 105,
+      "madeup-shop-c": 96,
+      "madeup-shop-d": 90,
+      "madeup-shop-e": 100
+    },
+    "readBackRows": 483
+  },
+  "perJob": [
+    {
+      "job": 1,
+      "shop": "shop-a",
+      "month": "2026-07",
+      "ms": 5062,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 2,
+      "shop": "shop-b",
+      "month": "2026-07",
+      "ms": 5944,
+      "writes": 64,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 3,
+      "shop": "shop-c",
+      "month": "2026-07",
+      "ms": 3197,
+      "writes": 32,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "waits_for_approval"
+      ]
+    },
+    {
+      "job": 4,
+      "shop": "shop-d",
+      "month": "2026-07",
+      "ms": 6485,
+      "writes": 72,
+      "expenses": 4,
+      "outcomes": [
+        "waits_for_approval",
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 5,
+      "shop": "shop-e",
+      "month": "2026-07",
+      "ms": 4539,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 6,
+      "shop": "shop-a",
+      "month": "2026-08",
+      "ms": 6014,
+      "writes": 64,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 7,
+      "shop": "shop-b",
+      "month": "2026-08",
+      "ms": 2948,
+      "writes": 31,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "job": 8,
+      "shop": "shop-c",
+      "month": "2026-08",
+      "ms": 4479,
+      "writes": 51,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "possible_duplicate",
+        "recorded"
+      ]
+    },
+    {
+      "job": 9,
+      "shop": "shop-d",
+      "month": "2026-08",
+      "ms": 3044,
+      "writes": 32,
+      "expenses": 2,
+      "outcomes": [
+        "waits_for_approval",
+        "recorded"
+      ]
+    },
+    {
+      "job": 10,
+      "shop": "shop-e",
+      "month": "2026-08",
+      "ms": 2307,
+      "writes": 25,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "asks_owner"
+      ]
+    },
+    {
+      "job": 11,
+      "shop": "shop-a",
+      "month": "2026-09",
+      "ms": 3944,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 12,
+      "shop": "shop-b",
+      "month": "2026-09",
+      "ms": 6381,
+      "writes": 71,
+      "expenses": 4,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "possible_duplicate",
+        "recorded"
+      ]
+    },
+    {
+      "job": 13,
+      "shop": "shop-c",
+      "month": "2026-09",
+      "ms": 6536,
+      "writes": 71,
+      "expenses": 4,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "possible_duplicate",
+        "recorded"
+      ]
+    },
+    {
+      "job": 14,
+      "shop": "shop-d",
+      "month": "2026-09",
+      "ms": 5006,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 15,
+      "shop": "shop-e",
+      "month": "2026-09",
+      "ms": 4384,
+      "writes": 47,
+      "expenses": 4,
+      "outcomes": [
+        "possible_duplicate",
+        "recorded",
+        "waits_for_approval",
+        "waits_for_approval"
+      ]
+    },
+    {
+      "job": 16,
+      "shop": "shop-a",
+      "month": "2026-10",
+      "ms": 3120,
+      "writes": 32,
+      "expenses": 3,
+      "outcomes": [
+        "asks_owner",
+        "recorded",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "job": 17,
+      "shop": "shop-b",
+      "month": "2026-10",
+      "ms": 5426,
+      "writes": 60,
+      "expenses": 4,
+      "outcomes": [
+        "recorded",
+        "waits_for_approval",
+        "recorded",
+        "waits_for_approval"
+      ]
+    },
+    {
+      "job": 18,
+      "shop": "shop-c",
+      "month": "2026-10",
+      "ms": 4557,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 19,
+      "shop": "shop-d",
+      "month": "2026-10",
+      "ms": 2566,
+      "writes": 25,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "asks_owner"
+      ]
+    },
+    {
+      "job": 20,
+      "shop": "shop-e",
+      "month": "2026-10",
+      "ms": 4838,
+      "writes": 45,
+      "expenses": 3,
+      "outcomes": [
+        "asks_owner",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 21,
+      "shop": "shop-a",
+      "month": "2026-11",
+      "ms": 4978,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 22,
+      "shop": "shop-b",
+      "month": "2026-11",
+      "ms": 4895,
+      "writes": 45,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "asks_owner"
+      ]
+    },
+    {
+      "job": 23,
+      "shop": "shop-c",
+      "month": "2026-11",
+      "ms": 1930,
+      "writes": 13,
+      "expenses": 2,
+      "outcomes": [
+        "asks_owner",
+        "waits_for_approval"
+      ]
+    },
+    {
+      "job": 24,
+      "shop": "shop-d",
+      "month": "2026-11",
+      "ms": 2431,
+      "writes": 25,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "asks_owner"
+      ]
+    },
+    {
+      "job": 25,
+      "shop": "shop-e",
+      "month": "2026-11",
+      "ms": 2997,
+      "writes": 32,
+      "expenses": 2,
+      "outcomes": [
+        "waits_for_approval",
+        "recorded"
+      ]
+    },
+    {
+      "job": 26,
+      "shop": "shop-a",
+      "month": "2026-07",
+      "ms": 4848,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 27,
+      "shop": "shop-b",
+      "month": "2026-07",
+      "ms": 4034,
+      "writes": 32,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "waits_for_approval"
+      ]
+    },
+    {
+      "job": 28,
+      "shop": "shop-c",
+      "month": "2026-07",
+      "ms": 5055,
+      "writes": 31,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "job": 29,
+      "shop": "shop-d",
+      "month": "2026-07",
+      "ms": 8559,
+      "writes": 65,
+      "expenses": 4,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "asks_owner",
+        "recorded"
+      ]
+    },
+    {
+      "job": 30,
+      "shop": "shop-e",
+      "month": "2026-07",
+      "ms": 4290,
+      "writes": 40,
+      "expenses": 4,
+      "outcomes": [
+        "possible_duplicate",
+        "waits_for_approval",
+        "recorded",
+        "asks_owner"
+      ]
+    },
+    {
+      "job": 31,
+      "shop": "shop-a",
+      "month": "2026-08",
+      "ms": 4753,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 32,
+      "shop": "shop-b",
+      "month": "2026-08",
+      "ms": 5501,
+      "writes": 52,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "waits_for_approval",
+        "recorded"
+      ]
+    },
+    {
+      "job": 33,
+      "shop": "shop-c",
+      "month": "2026-08",
+      "ms": 4519,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 34,
+      "shop": "shop-d",
+      "month": "2026-08",
+      "ms": 4064,
+      "writes": 39,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "possible_duplicate",
+        "waits_for_approval"
+      ]
+    },
+    {
+      "job": 35,
+      "shop": "shop-e",
+      "month": "2026-08",
+      "ms": 6892,
+      "writes": 64,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 36,
+      "shop": "shop-a",
+      "month": "2026-09",
+      "ms": 4766,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 37,
+      "shop": "shop-b",
+      "month": "2026-09",
+      "ms": 9261,
+      "writes": 84,
+      "expenses": 4,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 38,
+      "shop": "shop-c",
+      "month": "2026-09",
+      "ms": 7449,
+      "writes": 51,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "job": 39,
+      "shop": "shop-d",
+      "month": "2026-09",
+      "ms": 3549,
+      "writes": 33,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "waits_for_approval",
+        "asks_owner"
+      ]
+    },
+    {
+      "job": 40,
+      "shop": "shop-e",
+      "month": "2026-09",
+      "ms": 7298,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 41,
+      "shop": "shop-a",
+      "month": "2026-10",
+      "ms": 4340,
+      "writes": 32,
+      "expenses": 2,
+      "outcomes": [
+        "waits_for_approval",
+        "recorded"
+      ]
+    },
+    {
+      "job": 42,
+      "shop": "shop-b",
+      "month": "2026-10",
+      "ms": 4503,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 43,
+      "shop": "shop-c",
+      "month": "2026-10",
+      "ms": 9891,
+      "writes": 64,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 44,
+      "shop": "shop-d",
+      "month": "2026-10",
+      "ms": 5313,
+      "writes": 31,
+      "expenses": 2,
+      "outcomes": [
+        "possible_duplicate",
+        "recorded"
+      ]
+    },
+    {
+      "job": 45,
+      "shop": "shop-e",
+      "month": "2026-10",
+      "ms": 8271,
+      "writes": 84,
+      "expenses": 4,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 46,
+      "shop": "shop-a",
+      "month": "2026-11",
+      "ms": 4160,
+      "writes": 45,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "asks_owner",
+        "recorded"
+      ]
+    },
+    {
+      "job": 47,
+      "shop": "shop-b",
+      "month": "2026-11",
+      "ms": 2439,
+      "writes": 25,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "asks_owner"
+      ]
+    },
+    {
+      "job": 48,
+      "shop": "shop-c",
+      "month": "2026-11",
+      "ms": 6118,
+      "writes": 64,
+      "expenses": 3,
+      "outcomes": [
+        "recorded",
+        "recorded",
+        "recorded"
+      ]
+    },
+    {
+      "job": 49,
+      "shop": "shop-d",
+      "month": "2026-11",
+      "ms": 3604,
+      "writes": 31,
+      "expenses": 2,
+      "outcomes": [
+        "possible_duplicate",
+        "recorded"
+      ]
+    },
+    {
+      "job": 50,
+      "shop": "shop-e",
+      "month": "2026-11",
+      "ms": 6010,
+      "writes": 44,
+      "expenses": 2,
+      "outcomes": [
+        "recorded",
+        "recorded"
+      ]
+    }
+  ]
+}

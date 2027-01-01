@@ -1,0 +1,162 @@
+[
+  {
+    "documentId": "01-revenue-recognition",
+    "version": "2e30bf0fcd4e",
+    "title": "Revenue recognition",
+    "rule": "a bank deposit is not automatically income. A deposit for a new sale is income when the sale is made, not when the cash arrives. A payment for an old invoice reduces the receivable, owner savings are capital, and a transfer or loan is not income. If the deposit cannot be matched, flag it for review.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "02-personal-withdrawal",
+    "version": "f422dca94ab2",
+    "title": "Personal spending is not a business expense",
+    "rule": "spending for the owner's personal or family use is not a business expense. Do not post it to a business expense category.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "03-internal-transfer",
+    "version": "62be990ec1e6",
+    "title": "Internal transfer is neither income nor expense",
+    "rule": "a transfer between the owner's own accounts is neither income nor expense. It is excluded from the profit and loss.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "04-receipt-required",
+    "version": "bb95a42b6182",
+    "title": "Every expense needs a receipt",
+    "rule": "every expense needs a receipt or invoice as evidence before it is posted. If there is no receipt, flag it for review, do not post it.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "05-rent-period",
+    "version": "626c18b8a99c",
+    "title": "Rent is recorded in the period it relates to",
+    "rule": "rent is recorded in the period it relates to, not in the month it is paid.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "06-utilities-consumed",
+    "version": "83c0d0ea435b",
+    "title": "Utilities recorded when consumed",
+    "rule": "utilities (electric, gas, water, internet) are recorded when consumed, not when the bill arrives.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "07-bank-charges",
+    "version": "ab57bd11613a",
+    "title": "Bank charges are an expense in the month they appear",
+    "rule": "bank charges and card processing fees are an expense in the month they appear on the statement.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "08-repairs-vs-improvements",
+    "version": "f7dfcc003863",
+    "title": "Repairs are expense, improvements are asset",
+    "rule": "a repair that restores an asset is an expense. An improvement that adds value or extends life is an asset (capitalized), not an expense.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "09-cogs-when-sold",
+    "version": "18692bea9871",
+    "title": "Cost of goods sold when sold",
+    "rule": "cost of goods sold is recorded in the month the goods are sold, not when they are purchased.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "10-month-close-signoff",
+    "version": "77b9a7fd5f37",
+    "title": "Month close requires matched entries and evidence",
+    "rule": "a month is closed only when income and expenses are matched, all entries have evidence, and no items are open. A month is not closed with open items.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "11-sales-when-made",
+    "version": "e9115ec49837",
+    "title": "Sales recorded when made",
+    "rule": "sales income is recorded when the sale is made, not when the cash is received. A sale on credit is income now and a receivable later.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "12-cash-vs-credit-sales",
+    "version": "2c5f12951856",
+    "title": "Cash vs credit sales",
+    "rule": "cash sales are recorded from the till or daily summary; credit sales are recorded from the invoice. Both are income.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "13-keep-receipts",
+    "version": "beb8dafa552b",
+    "title": "Keep receipts for the required period",
+    "rule": "receipts and invoices must be kept for at least the period required by tax law, in a form the tax authority accepts.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "14-owner-signoff-before-close",
+    "version": "f08343f5c6ec",
+    "title": "Owner signs off before close",
+    "rule": "no month is closed until the owner has reviewed the summary and signed off. The worker prepares; the owner approves.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "15-flag-unclear",
+    "version": "328d814b1adb",
+    "title": "Flag unclear entries, do not guess",
+    "rule": "if an entry is unclear, duplicated or missing evidence, flag it for review. Do not guess the category.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "16-owner-drawings-separate",
+    "version": "1b67e59c4f85",
+    "title": "Owner drawings recorded separately",
+    "rule": "the owner's drawings or salary are recorded in their own account, separate from business expenses. They never reduce an expense category.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "17-loan-split",
+    "version": "e38967dd88af",
+    "title": "Loan repayments split principal and interest",
+    "rule": "a loan repayment is split into principal, which reduces the liability, and interest, which is an expense.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "18-depreciation-monthly",
+    "version": "0444e3dd9bfe",
+    "title": "Depreciation recorded monthly",
+    "rule": "depreciation on fixed assets (equipment, furniture, vehicles) is recorded monthly over the asset's useful life.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "19-bad-debts",
+    "version": "08b9cfca9b89",
+    "title": "Bad debts written off with evidence",
+    "rule": "a receivable is written off as a bad debt only with evidence that it will not be collected (for example, a customer's bankruptcy or a written-off confirmation).",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  },
+  {
+    "documentId": "20-year-end-adjustments",
+    "version": "3ccf984884dc",
+    "title": "Year-end adjustments before closing",
+    "rule": "before closing the year, make adjustments for accruals (expenses incurred but not yet billed) and prepayments (paid but not yet incurred). Only then close the year.",
+    "approvedBy": "human:founder",
+    "status": "stable"
+  }
+]
