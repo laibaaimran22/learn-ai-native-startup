@@ -33,6 +33,8 @@ await sql.query(`ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT, INSERT,
 await sql.query(`ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT USAGE, SELECT ON SEQUENCES TO ${APP_ROLE}`);
 // audit_log is append-only for the app too: no UPDATE or DELETE privilege.
 await sql.query(`REVOKE UPDATE, DELETE ON audit_log FROM ${APP_ROLE}`);
+// case_records is append-only for the app too: no UPDATE or DELETE privilege.
+await sql.query(`REVOKE UPDATE, DELETE ON case_records FROM ${APP_ROLE}`);
 
 const appUrl = new URL(ownerUrl);
 appUrl.username = APP_ROLE;

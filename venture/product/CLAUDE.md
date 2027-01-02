@@ -20,6 +20,12 @@ One month of books kept and closed for one small shop: transactions in, categori
 - **Face 1 (standalone AI Worker):** one Durable Object per conversation, Pi Durable harness, Workflows for long jobs, Queues for async work. Runs the monthly close as a durable process.
 - **Face 2 (MCP connector + apps):** same Worker, same core, reached through Claude and ChatGPT. Never duplicates a rule.
 - **Shared core:** tenant module (company from signed-in user), Neon with forced row-level security, one Workflow per business process, role contract, replay-safe side effects (idempotency key saved with api.memo() before any outside call), skills, search by meaning, evals, paid check.
+
+## Step 19 architecture decision
+
+- Mechanism for each job: MonthlyClose is a Cloudflare Workflow with stable id `company-<companyId>-close-<yyyy-mm>` (hyphens, because Cloudflare rejects colons in instance ids). A single approval inside a conversation stays in the worker's Durable Object (step 18). Web events (bank feed/payment) arrive as signed webhooks (WEBHOOK_SECRET is a required secret; the route fails closed without it), are recorded in an outbox, and a consumer accepts each event once with an atomic claim (claim, handle, release on failure). The daily Cron Trigger starts each active company's close from `list_close_company_ids()` and consumes pending outbox events; a second run is safe because of the stable id and accept-once outbox. Budget, per-company/period locks and the stop switch live in one coordinator Durable Object per worker, reached via ctx.exports.Coordinator; the Workflow checks the stop switch before every new step and releases the lock and budget on a stop.
+- Case file (SSoR): append-only records with origin (observed/confirmed/reported/inferred) assigned by the server and two times (valid-from, recorded-at); corrections are new records that supersede; decisions recorded before acting with KSoR versions (04, 10, 14) and DSoR evidence ids. case_records is append-only at the DB level (trigger + revoked UPDATE/DELETE).
+- Coordinator is wired into the Workflow via ctx.exports.Coordinator (env.COORDINATOR is not present in this config style).
 - **Three records (book's architecture):**
   - KSoR: expert's approved rules in venture/ksor/. The only source of rules. Cited by document and version.
   - SSoR: one append-only case file per matter (matters + case_records). Each claim has an origin the server assigns (observed, confirmed, reported, inferred) and two times. Corrections supersede.
